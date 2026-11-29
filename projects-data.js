@@ -1,6 +1,26 @@
 /* قائمة المشاريع: الترتيب هنا هو ترتيب ظهورها في الموقع. */
 window.PROJECTS=[
   {
+    "slug": "sprinto",
+    "cover": "sprinto-cover.jpg",
+    "platform": "Easy Order",
+    "year": "2026",
+    "title": {
+      "ar": "سبرينتو",
+      "en": "Sprinto"
+    },
+    "desc": {
+      "ar": "متجر كوتشيات أوريجينال للرجال بهوية داكنة وتجربة شراء أقرب لمواقع الأزياء.",
+      "en": "A men's original-sneakers store with a dark identity and a shopping experience closer to a fashion site."
+    },
+    "href": "sprinto.html",
+    "workType": {
+      "ar": "هوية ومتجر إلكتروني",
+      "en": "Brand identity & online store"
+    },
+    "kind": "store"
+  },
+  {
     "slug": "ladyland",
     "cover": "06.jpg",
     "platform": "Shopify",

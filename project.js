@@ -134,6 +134,7 @@
       return '<figure><img src="' + esc(source) + '" alt="Client feedback" loading="lazy" data-lightbox onerror="this.remove()"></figure>';
     }).join("");
 
+    if (P.credit) { out += '<p class="case-credit" style="font-size:.78rem;opacity:.7;margin:10px 0 0"><a href="' + esc(P.credit.href || '#') + '" target="_blank" rel="noopener" style="color:inherit">' + translated(P.credit.ar, P.credit.en) + '</a></p>'; }
     return out + '</div>';
   }
 
