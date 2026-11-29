@@ -11,9 +11,9 @@ var PACKAGES=[
   "pop": false,
   "price": {
    "eg": 700,
-   "gulf": 700,
-   "uae": 690,
-   "intl": 190
+   "gulf": 450,
+   "uae": 440,
+   "intl": 120
   },
   "name": {
    "ar": "صفحة منتج",
@@ -71,9 +71,9 @@ var PACKAGES=[
   "pop": true,
   "price": {
    "eg": 1200,
-   "gulf": 1200,
-   "uae": 1180,
-   "intl": 320
+   "gulf": 800,
+   "uae": 780,
+   "intl": 220
   },
   "name": {
    "ar": "صفحة بيع Plus",
@@ -135,9 +135,9 @@ var PACKAGES=[
   "pop": false,
   "price": {
    "eg": 2000,
-   "gulf": 2200,
-   "uae": 2150,
-   "intl": 590
+   "gulf": 1400,
+   "uae": 1370,
+   "intl": 380
   },
   "name": {
    "ar": "متجر مصغّر",
@@ -199,9 +199,9 @@ var PACKAGES=[
   "pop": false,
   "price": {
    "eg": 1700,
-   "gulf": 1800,
-   "uae": 1760,
-   "intl": 480
+   "gulf": 1200,
+   "uae": 1180,
+   "intl": 320
   },
   "name": {
    "ar": "إطلاق Shopify",
@@ -224,8 +224,8 @@ var PACKAGES=[
    "en": "Up to 10"
   },
   "scope": {
-   "ar": "حتى 10 منتجات، باستخدام قالب مجاني متاح دون برمجة مخصصة كبيرة.",
-   "en": "Up to 10 products using an available free theme, without major custom coding."
+   "ar": "حتى 10 منتجات، على قالب مناسب مضبوط على ألوان وهوية علامتك.",
+   "en": "Up to 10 products on a suitable theme tuned to your brand colours and identity."
   },
   "items": {
    "ar": [
@@ -261,9 +261,9 @@ var PACKAGES=[
   "pop": true,
   "price": {
    "eg": 2500,
-   "gulf": 3200,
-   "uae": 3130,
-   "intl": 850
+   "gulf": 2100,
+   "uae": 2060,
+   "intl": 570
   },
   "name": {
    "ar": "متجر بهوية",
@@ -323,9 +323,9 @@ var PACKAGES=[
   "pop": false,
   "price": {
    "eg": 3500,
-   "gulf": 4500,
-   "uae": 4400,
-   "intl": 1200
+   "gulf": 3200,
+   "uae": 3140,
+   "intl": 860
   },
   "name": {
    "ar": "Shopify مخصص",
@@ -385,9 +385,9 @@ var PACKAGES=[
   "pop": false,
   "price": {
    "eg": 1200,
-   "gulf": 1200,
-   "uae": 1180,
-   "intl": 320
+   "gulf": 750,
+   "uae": 740,
+   "intl": 200
   },
   "name": {
    "ar": "إطلاق المتجر",
@@ -449,9 +449,9 @@ var PACKAGES=[
   "pop": true,
   "price": {
    "eg": 2000,
-   "gulf": 2200,
-   "uae": 2150,
-   "intl": 590
+   "gulf": 1300,
+   "uae": 1280,
+   "intl": 350
   },
   "name": {
    "ar": "متجر بهوية",
@@ -513,9 +513,9 @@ var PACKAGES=[
   "pop": false,
   "price": {
    "eg": 2800,
-   "gulf": 3000,
-   "uae": 2930,
-   "intl": 800
+   "gulf": 2100,
+   "uae": 2060,
+   "intl": 570
   },
   "name": {
    "ar": "متجر كامل",
@@ -575,9 +575,9 @@ var PACKAGES=[
   "pop": false,
   "price": {
    "eg": 1200,
-   "gulf": 1200,
-   "uae": 1180,
-   "intl": 320
+   "gulf": 750,
+   "uae": 740,
+   "intl": 200
   },
   "name": {
    "ar": "إطلاق المتجر",
@@ -639,9 +639,9 @@ var PACKAGES=[
   "pop": true,
   "price": {
    "eg": 2000,
-   "gulf": 2200,
-   "uae": 2150,
-   "intl": 590
+   "gulf": 1300,
+   "uae": 1280,
+   "intl": 350
   },
   "name": {
    "ar": "متجر بهوية",
@@ -703,9 +703,9 @@ var PACKAGES=[
   "pop": false,
   "price": {
    "eg": 2800,
-   "gulf": 3000,
-   "uae": 2930,
-   "intl": 800
+   "gulf": 2100,
+   "uae": 2060,
+   "intl": 570
   },
   "name": {
    "ar": "متجر كامل",
