@@ -166,7 +166,7 @@
     '<span class="case-kicker">' + label("packs") + '</span>' +
     '<h2>' + translated("خلينا نبني تجربة مناسبة لعلامتك.", "Let's build an experience that fits your brand.", "span") + '</h2>' +
     '<p>' + label("packsp") + '</p></div>' +
-    '<a class="btn" href="https://wa.me/201123449977" target="_blank" rel="noopener">' + label("whatsapp") + '</a></div></section>' +
+    '<a class="btn" href="packages.html">' + translated("اختار باقتك", "Choose your package") + '</a> <a class="btn" href="https://wa.me/201123449977" target="_blank" rel="noopener">' + label("whatsapp") + '</a></div></section>' +
     '<div class="wrap" style="max-width:1280px;margin-inline:auto;padding-inline:clamp(18px,6vw,90px)">' + renderPricing() + '</div>' +
     renderNext();
 
