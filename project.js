@@ -94,7 +94,6 @@
     if (projectRecord && projectRecord.workType) meta.push('<div><dt>' + label("workType") + '</dt><dd>' + paired(projectRecord.workType) + '</dd></div>');
     if (P.platform) meta.push('<div><dt>' + label("platform") + '</dt><dd>' + esc(P.platform) + '</dd></div>');
     if (P.year) meta.push('<div><dt>' + label("year") + '</dt><dd>' + esc(P.year) + '</dd></div>');
-    if (P.live) meta.push('<div><dt></dt><dd><a href="' + esc(P.live) + '" target="_blank" rel="noopener">' + label("live") + '</a></dd></div>');
 
     var voice = "";
     if (P.voice && P.voice.audio) {
