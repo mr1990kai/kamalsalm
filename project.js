@@ -96,6 +96,18 @@
     if (P.year) meta.push('<div><dt>' + label("year") + '</dt><dd>' + esc(P.year) + '</dd></div>');
     if (P.live) meta.push('<div><dt></dt><dd><a href="' + esc(P.live) + '" target="_blank" rel="noopener">' + label("live") + '</a></dd></div>');
 
+    var voice = "";
+    if (P.voice && P.voice.audio) {
+      voice = '<figure class="case-voice" style="margin:28px 0 0;padding:24px 22px;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:var(--pv-radius,18px);box-shadow:0 10px 30px rgba(0,0,0,.05)">' +
+        '<figcaption style="margin:0 0 6px;font:700 .68rem var(--pv-latin);letter-spacing:.14em;color:var(--pv-muted)">' + paired(P.voice.kicker) + '</figcaption>' +
+        '<figcaption style="margin:0 0 14px;font:700 .68rem var(--pv-latin);letter-spacing:.14em;color:var(--pv-muted)">' + paired(P.voice.label) + '</figcaption>' +
+        '<audio controls preload="none" style="width:100%;margin:0 0 16px" aria-label="Client voice message">' +
+        P.voice.audio.map(function (a) { return '<source src="' + esc(a.src) + '" type="' + esc(a.type) + '">'; }).join("") + '</audio>' +
+        '<blockquote lang="ar" dir="rtl" style="margin:0;font-weight:600;line-height:2;color:var(--pv-ink)">' + esc(P.voice.transcript) + '</blockquote>' +
+        '<p style="margin:16px 0 0;font-weight:700">' + paired(P.voice.name) + ' <span style="color:var(--pv-muted);font-weight:500">· ' + paired(P.voice.role) + '</span></p>' +
+        '</figure>';
+    }
+
     return '<div class="pv-case-info">' +
       '<span class="case-kicker">' + label("brief") + '</span>' +
       '<h2>' + translated("من المطلوب إلى تجربة أوضح.", "From the brief to a clearer experience.", "span") + '</h2>' +
@@ -104,6 +116,7 @@
       '<ul>' + builtItems + '</ul>' +
       quote +
       '<dl class="pv-case-meta">' + meta.join("") + '</dl>' +
+      voice +
       '</div>';
   }
 
