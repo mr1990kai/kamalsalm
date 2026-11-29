@@ -84,7 +84,7 @@ footer{margin-top:90px;border-top:1px solid var(--line);padding:30px 5%;text-ali
 <meta name="theme-color" content="#2b1810">
 <!-- /seo -->
  <link rel="stylesheet" href="portfolio-site.css">
-</head>
+<style>.pk-proof{margin:36px auto 8px}.pk-proof h2{margin:0 0 6px}.pk-proof-sub{color:#555;margin:0 0 18px}.pk-proof-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.pk-proof-grid a{display:block;color:inherit;text-decoration:none}.pk-proof-grid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;display:block;background:#eee}.pk-proof-grid b{display:block;margin-top:6px;font-size:.88rem}.pk-proof-grid small{color:#666}.pk-proof-link{font-weight:700;color:#b5412b;text-decoration:none}</style></head>
 <body class="packages-page">
 <header>
   <a class="back" href="design.html" data-ar="← العودة" data-en="← Back">← العودة</a>
@@ -104,6 +104,8 @@ footer{margin-top:90px;border-top:1px solid var(--line);padding:30px 5%;text-ali
   </div>
   <p class="market-hint" id="marketHint" aria-live="polite"></p>
 </section>
+
+<section class="wrap pk-proof" id="proof"><h2 data-ar="من شغلي الحقيقي" data-en="Real work">من شغلي الحقيقي</h2><p class="pk-proof-sub" data-ar="تصميم مخصص بهوية كل براند، وكود مخصص لما المتجر يحتاجه، والمتجر والحسابات والدومين باسمك." data-en="A custom design for each brand, custom code where the store needs it, and the store, accounts and domain in your name."></p><div class="pk-proof-grid" id="proofGrid"></div><p><a class="pk-proof-link" href="projects.html" data-ar="شاهد كل المشاريع ←" data-en="See all projects →">شاهد كل المشاريع ←</a></p></section>
 
 <section class="wrap pk-offer-wrap"><div class="pk-offer" id="offer" hidden></div></section>
 
@@ -126,7 +128,7 @@ footer{margin-top:90px;border-top:1px solid var(--line);padding:30px 5%;text-ali
  <div class="process-grid">
   <article><span>01</span><h3 data-ar="اختار الباقة وابعث التفاصيل" data-en="Choose and brief">اختار الباقة وابعث التفاصيل</h3><p data-ar="املأ نموذج المشروع وحدد الروابط والمنتجات اللي هتشتغل عليها." data-en="Complete the project brief and share relevant links and product information.">املأ نموذج المشروع وحدد الروابط والمنتجات اللي هتشتغل عليها.</p></article>
   <article><span>02</span><h3 data-ar="تأكيد النطاق والدفع" data-en="Confirm scope and payment">تأكيد النطاق والدفع</h3><p data-ar="نتفق على التفاصيل والتعديلات المطلوبة. التنفيذ يبدأ بعد تأكيد دفع المبلغ كاملًا." data-en="We confirm scope and revisions. Work starts once full payment is confirmed.">نتفق على التفاصيل والتعديلات المطلوبة. التنفيذ يبدأ بعد تأكيد دفع المبلغ كاملًا.</p></article>
-  <article><span>03</span><h3 data-ar="معاينة وتسليم" data-en="Review and handover">معاينة وتسليم</h3><p data-ar="تراجع الشغل حسب التعديلات المكتوبة في الباقة، وبعدها نسلّم الشغل النهائي." data-en="Review the work within the package revision allowance, then I deliver the final work.">تراجع الشغل حسب التعديلات المكتوبة في الباقة، وبعدها نسلّم الشغل النهائي.</p></article>
+  <article><span>03</span><h3 data-ar="معاينة وطلب تجريبي وتسليم" data-en="Review and handover">معاينة وتسليم</h3><p data-ar="تراجع الشغل حسب التعديلات المكتوبة في الباقة، وبعدها نسلّم الشغل النهائي." data-en="Review the work within the package revision allowance, then I deliver the final work.">تراجع الشغل حسب التعديلات المكتوبة في الباقة، وبعدها نسلّم الشغل النهائي.</p></article>
  </div>
  <p class="note policy" data-ar="يشمل التسليم 7 أيام لمعالجة الأخطاء الفنية داخل النطاق المتفق عليه، وليس إضافة مزايا جديدة. اشتراك المنصة والدومين والقوالب والتطبيقات المدفوعة غير مشمولة." data-en="Handover includes 7 days for fixing technical errors within the agreed scope, not adding new features. Platform subscriptions, domains, paid themes and apps are excluded.">يشمل التسليم 7 أيام لمعالجة الأخطاء الفنية داخل النطاق المتفق عليه، وليس إضافة مزايا جديدة. اشتراك المنصة والدومين والقوالب والتطبيقات المدفوعة غير مشمولة.</p>
 </section>
@@ -394,5 +396,9 @@ $('#waBtn').addEventListener('click',function(){
  window.open('https://wa.me/'+CONFIG.WHATSAPP+'?text='+encodeURIComponent(msg),'_blank','noopener');
 });
 </script>
+<a id="floatOrder" href="#order" style="position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:50;background:#b5412b;color:#fff;padding:14px 30px;border-radius:999px;font-weight:700;font-family:inherit;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.28);white-space:nowrap" data-ar="اطلب باقتك الآن" data-en="Order your package now">اطلب باقتك الآن</a>
+<script>(function(){var b=document.getElementById('floatOrder'),o=document.getElementById('order');if(!b||!o||!window.IntersectionObserver)return;new IntersectionObserver(function(e){b.style.display=e[0].isIntersecting?'none':''}).observe(o)})();</script>
+<script src="projects-data.js"></script>
+<script>(function(){var g=document.getElementById('proofGrid');if(!g||!window.PROJECTS)return;var L=document.documentElement.lang==='en'?'en':'ar';g.innerHTML=window.PROJECTS.slice(0,6).map(function(p){return '<a href="'+p.href+'"><img loading="lazy" src="'+p.cover+'" alt=""><b>'+p.title.ar+'</b><small>'+p.platform+'</small></a>'}).join('')})();</script>
 </body>
 </html>
