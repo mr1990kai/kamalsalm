@@ -1,6 +1,26 @@
 /* قائمة المشاريع: الترتيب هنا هو ترتيب ظهورها في الموقع. */
 window.PROJECTS=[
   {
+    "slug": "nova",
+    "cover": "nova-cover.jpg",
+    "platform": "Easy Order",
+    "year": "2026",
+    "title": {
+      "ar": "nova",
+      "en": "nova"
+    },
+    "desc": {
+      "ar": "متجر ملابس حريمي بهوية عصرية وأنثوية، رمادي ونبيتي وبرعم لوتس، لعلامة شعبية.",
+      "en": "A women's clothing store with a modern, feminine identity in grey and burgundy with a lotus-bud mark, for a popular brand."
+    },
+    "href": "nova.html",
+    "workType": {
+      "ar": "هوية ومتجر إلكتروني",
+      "en": "Brand identity & online store"
+    },
+    "kind": "store"
+  },
+  {
     "slug": "sprinto",
     "cover": "sprinto-cover.jpg",
     "platform": "Easy Order",
