@@ -27,6 +27,7 @@
     brief: ["الفكرة والتحدي", "THE BRIEF"],
     built: ["ما تم تنفيذه", "THE BUILD"],
     review: ["انطباع العميل", "CLIENT FEEDBACK"],
+    reviews: ["آراء العميلات", "CUSTOMER REVIEWS"],
     packs: ["عندك مشروع مشابه؟", "HAVE A SIMILAR PROJECT?"],
     packsp: ["راجع الباقات أو ابعت تفاصيل مشروعك وخلينا نحدد النطاق المناسب.", "Explore the packages or send your project details so we can define the right scope."],
     all: ["استعرض الباقات", "EXPLORE PACKAGES"],
@@ -122,7 +123,6 @@
   function renderGallery() {
     var videos = (P.video || []).filter(Boolean);
     var gallery = (P.gallery || []).filter(Boolean);
-    var reviews = (P.reviews || []).filter(Boolean);
     var cardCover = projectRecord && projectRecord.cover;
     if (cardCover && cardCover !== P.hero && gallery.indexOf(cardCover) === -1) {
       gallery.unshift(cardCover);
@@ -142,12 +142,29 @@
       return '<figure><img src="' + esc(source) + '" alt="' + esc(P.title.en) + '" loading="lazy" data-lightbox onerror="this.remove()"></figure>';
     }).join("");
 
-    out += reviews.map(function (source) {
-      return '<figure><img src="' + esc(source) + '" alt="Client feedback" loading="lazy" data-lightbox onerror="this.remove()"></figure>';
-    }).join("");
-
     if (P.credit) { out += '<p class="case-credit" style="font-size:.78rem;opacity:.7;margin:10px 0 0"><a href="' + esc(P.credit.href || '#') + '" target="_blank" rel="noopener" style="color:inherit">' + translated(P.credit.ar, P.credit.en) + '</a></p>'; }
     return out + '</div>';
+  }
+
+  function renderReviews() {
+    var reviews = (P.reviews || []).filter(Boolean);
+    if (!reviews.length) return "";
+    function card(source, clone) {
+      return '<figure class="rev-card"' + (clone ? ' aria-hidden="true"' : '') + '>' +
+        '<img src="' + esc(source) + '" alt="' + esc(lang === "en" ? "Customer review" : "تقييم عميلة") +
+        '" decoding="async" data-lightbox onerror="this.parentNode.hidden=true">' +
+        '</figure>';
+    }
+    var cards = reviews.map(function (source) { return card(source, false); }).join("") +
+      reviews.map(function (source) { return card(source, true); }).join("");
+    return '<section class="case-reviews case-reveal">' +
+      '<div class="case-reviews-head">' +
+      '<span class="case-kicker">' + label("reviews") + '</span>' +
+      '<h2>' + translated("تجربة المتجر كما وصفها العميلات.", "The store experience, in customers\' own words.", "span") + '</h2>' +
+      '</div>' +
+      '<div class="rev-marquee" role="group" aria-label="' + esc(lang === "en" ? "Customer reviews" : "آراء العميلات") + '">' +
+      '<div class="rev-track">' + cards + '</div>' +
+      '</div></section>';
   }
 
   function renderPricing() {
@@ -175,6 +192,7 @@
   $("#app").innerHTML =
     renderHero() +
     '<section class="pv-case-grid">' + renderInfo() + renderGallery() + '</section>' +
+    renderReviews() +
     '<section class="case-cta case-reveal"><div class="case-cta-inner"><div>' +
     '<span class="case-kicker">' + label("packs") + '</span>' +
     '<h2>' + translated("خلينا نبني تجربة مناسبة لعلامتك.", "Let's build an experience that fits your brand.", "span") + '</h2>' +
