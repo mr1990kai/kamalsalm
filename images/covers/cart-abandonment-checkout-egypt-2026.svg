@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">السلة المتروكة: 7 من كل 10 بيسيبوا قبل الدفع</title>
+<desc id="desc">غلاف تحريري لمقال الميديا باينج عن ترك السلة والشيك أوت في مصر.</desc>
+<rect width="1200" height="630" fill="#F3F2EE"/>
+<circle cx="1115" cy="52" r="220" fill="#D8B96A" opacity=".14"/>
+<circle cx="620" cy="610" r="150" fill="#B42318" opacity=".06"/>
+<rect x="64" y="58" width="468" height="514" rx="26" fill="#111"/>
+<path d="M90 94 H506" stroke="#4A4A4A" stroke-width="1"/>
+<text x="96" y="83" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#F3F2EE">KAMAL / FIELD NOTES</text>
+<g>
+  <circle cx="298" cy="298" r="150" fill="#D8B96A"/>
+  <path d="M186 226 H216 L246 356" stroke="#F3F2EE" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M232 250 H404 L388 340 H248 Z" fill="#F3F2EE"/>
+  <path d="M250 268 H386" stroke="#BDBDB6" stroke-width="9" stroke-linecap="round"/>
+  <path d="M258 292 H378" stroke="#BDBDB6" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="272" cy="382" r="17" fill="#F3F2EE"/>
+  <circle cx="368" cy="382" r="17" fill="#F3F2EE"/>
+  <circle cx="272" cy="382" r="7" fill="#111"/>
+  <circle cx="368" cy="382" r="7" fill="#111"/>
+  <circle cx="392" cy="212" r="52" fill="#B42318"/>
+  <text x="392" y="222" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#fff">70%</text>
+  <text x="392" y="246" text-anchor="middle" font-family="Arial,Tahoma,sans-serif" font-size="15" font-weight="700" fill="#fff">سايبين</text>
+  <path d="M196 440 H400" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+</g>
+<circle cx="492" cy="118" r="9" fill="#B42318"/>
+<rect x="650" y="106" width="460" height="44" rx="22" fill="#B42318"/>
+<text x="1080" y="135" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="19" font-weight="700" fill="#fff">الميديا باينج</text>
+<text x="1110" y="270" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="48" font-weight="700" fill="#111">7 من كل 10</text>
+<text x="1110" y="336" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="48" font-weight="700" fill="#111">بيسيبوا السلة</text>
+<text x="1110" y="404" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="34" font-weight="700" fill="#B42318">والسبب مش السعر</text>
+<path d="M650 508 H1110" stroke="#BDBDB6" stroke-width="2"/>
+<circle cx="668" cy="548" r="6" fill="#B42318"/>
+<circle cx="690" cy="548" r="6" fill="#D8B96A"/>
+<circle cx="712" cy="548" r="6" fill="#73877C"/>
+<text x="1110" y="554" text-anchor="end" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="#111">KAMAL ELNHAWRY</text>
+<text x="1110" y="582" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="16" fill="#595959">أفكار تسويقية من الواقع</text>
+</svg>
