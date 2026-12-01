@@ -1,6 +1,26 @@
 /* قائمة المشاريع: الترتيب هنا هو ترتيب ظهورها في الموقع. */
 window.PROJECTS=[
   {
+      "slug": "vibmarket",
+      "cover": "vibmarket-cover.jpg",
+      "platform": "Easy Order",
+      "year": "2026",
+      "title": {
+          "ar": "vib-market",
+          "en": "vib-market"
+      },
+      "desc": {
+          "ar": "صفحة هبوط لحمالة أطفال بتصميم جديد وأقسام مرتبة حتى طلب الشراء.",
+          "en": "A baby carrier landing page with a new design and sections arranged up to the order."
+      },
+      "href": "vibmarket.html",
+      "workType": {
+          "ar": "صفحة هبوط",
+          "en": "Landing page"
+      },
+      "kind": "landing"
+  },
+  {
     "slug": "nova",
     "cover": "nova-cover.jpg",
     "platform": "Easy Order",
