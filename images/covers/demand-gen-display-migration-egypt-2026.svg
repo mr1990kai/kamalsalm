@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Demand Gen: كامباين الديسبلاي بتنتقل لبيت جديد</title>
+<desc id="desc">غلاف تحريري لمقال الميديا باينج عن نقل كامبينز الديسبلاي إلى Demand Gen.</desc>
+<rect width="1200" height="630" fill="#F3F2EE"/>
+<circle cx="1115" cy="52" r="220" fill="#D8B96A" opacity=".14"/>
+<circle cx="620" cy="610" r="150" fill="#B42318" opacity=".06"/>
+<rect x="64" y="58" width="468" height="514" rx="26" fill="#111"/>
+<path d="M90 94 H506" stroke="#4A4A4A" stroke-width="1"/>
+<text x="96" y="83" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#F3F2EE">KAMAL / FIELD NOTES</text>
+<g>
+  <circle cx="298" cy="298" r="150" fill="#D8B96A"/>
+  <rect x="206" y="216" width="104" height="150" rx="14" fill="#F3F2EE"/>
+  <rect x="318" y="246" width="96" height="120" rx="14" fill="#F3F2EE" opacity=".75"/>
+  <path d="M232 262 H284" stroke="#BDBDB6" stroke-width="9" stroke-linecap="round"/>
+  <path d="M232 288 H270" stroke="#BDBDB6" stroke-width="9" stroke-linecap="round"/>
+  <path d="M340 276 H392" stroke="#BDBDB6" stroke-width="9" stroke-linecap="round"/>
+  <path d="M236 408 H372" stroke="#111" stroke-width="9" stroke-linecap="round"/>
+  <path d="M352 388 L376 408 L352 428" stroke="#111" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="392" cy="212" r="46" fill="#B42318"/>
+  <text x="392" y="224" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#fff">DG</text>
+</g>
+<circle cx="492" cy="118" r="9" fill="#B42318"/>
+<rect x="650" y="106" width="460" height="44" rx="22" fill="#B42318"/>
+<text x="1080" y="135" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="19" font-weight="700" fill="#fff">الميديا باينج</text>
+<text x="1110" y="270" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="48" font-weight="700" fill="#111">الديسبلاي</text>
+<text x="1110" y="336" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="44" font-weight="700" fill="#111">بتنتقل لـ Demand Gen</text>
+<text x="1110" y="404" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="30" font-weight="700" fill="#B42318">جهّز قبل ما تتنقل لوحدها</text>
+<path d="M650 508 H1110" stroke="#BDBDB6" stroke-width="2"/>
+<circle cx="668" cy="548" r="6" fill="#B42318"/>
+<circle cx="690" cy="548" r="6" fill="#D8B96A"/>
+<circle cx="712" cy="548" r="6" fill="#73877C"/>
+<text x="1110" y="554" text-anchor="end" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="#111">KAMAL ELNHAWRY</text>
+<text x="1110" y="582" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="16" fill="#595959">أفكار تسويقية من الواقع</text>
+</svg>
