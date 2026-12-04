@@ -2,6 +2,16 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "merchant-center-product-disapprovals-egypt-2026",
+    title: "المنتج مش ظاهر على جوجل؟ تشخيص رفض المنتجات في Merchant Center",
+    excerpt: "ليه منتجاتك بتترفض في Merchant Center وإزاي تصلحها: المعرّفات والباركود، الصور اللي عليها عروض، تطابق السعر والتوفر، سياسة الاسترجاع، ومهلة الـ28 يوم قبل إيقاف الحساب.",
+    date: "2026-12-04",
+    category: "الميديا باينج",
+    lang: "ar",
+    read: 13,
+    cover: 'images/covers/merchant-center-product-disapprovals-egypt-2026.svg'
+  },
+  {
     slug: "ai-max-search-campaigns-egypt-2026",
     title: "AI Max في جوجل أدز: إزاي تسيب البحث يتوسّع من غير ما تسيب البراند",
     excerpt: "كامباينز البحث الجديدة بتطلع بـ AI Max مفعّل افتراضيًا. إيه اللي بيتفعّل لوحده، إيه اللي بيتكسر (صفحات الهبوط والأصول المثبتة)، سلّم التحكم والتقارير، وموعد ترحيل DSA في فبراير 2027.",
