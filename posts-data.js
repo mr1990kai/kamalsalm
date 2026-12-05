@@ -2,6 +2,16 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "incrementality-lift-tests-egypt-2026",
+    title: "إعلانك بيبيع فعلًا ولا بياخد كريدت على بيع كان هيحصل؟ دليل اختبارات الرفع (Incrementality)",
+    excerpt: "الفرق بين الإسناد والسببية: إزاي تقيس الرفع الحقيقي بإعلاناتك بأدوات جوجل وميتا (Conversion Lift، Geo، Holdback/Go-dark)، وإيه البديل اللي ينفع بميزانية مصرية صغيرة.",
+    date: "2026-12-05",
+    category: "الميديا باينج",
+    lang: "ar",
+    read: 14,
+    cover: 'images/covers/incrementality-lift-tests-egypt-2026.svg'
+  },
+  {
     slug: "merchant-center-product-disapprovals-egypt-2026",
     title: "المنتج مش ظاهر على جوجل؟ تشخيص رفض المنتجات في Merchant Center",
     excerpt: "ليه منتجاتك بتترفض في Merchant Center وإزاي تصلحها: المعرّفات والباركود، الصور اللي عليها عروض، تطابق السعر والتوفر، سياسة الاسترجاع، والمهلة اللي بيحددها حسابك قبل الإيقاف.",
