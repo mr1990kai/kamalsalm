@@ -1,5 +1,46 @@
 /* قائمة المشاريع: الترتيب هنا هو ترتيب ظهورها في الموقع. */
 window.PROJECTS=[
+{
+    "slug": "nutrinour",
+    "cover": "nutrinour-cover.jpg",
+    "platform": "Easy Order",
+    "year": "2026",
+    "title": {
+        "ar": "نترينور",
+        "en": "Nutrinour"
+    },
+    "desc": {
+        "ar": "متجر أعشاب ومكملات تغذية علاجية لدكتورة نور سليمان، بهوية زيتوني وكريمي وتجربة شراء كاملة.",
+        "en": "A herbal and therapeutic-nutrition store for Dr. Nour Soliman, with an olive-and-cream identity and a complete shopping experience."
+    },
+    "href": "nutrinour.html",
+    "workType": {
+        "ar": "متجر إلكتروني وتجربة شراء",
+        "en": "Online store & shopping experience"
+    },
+    "kind": "store"
+},
+{
+    "slug": "lume",
+    "cover": "lume-cover.jpg",
+    "platform": "Easy Order",
+    "year": "2026",
+    "title": {
+        "ar": "لومي بيدز",
+        "en": "Lume Beads"
+    },
+    "desc": {
+        "ar": "متجر هاند ميد للشنط والديكور، بهوية ماروني وبيج ولمسة لؤلؤ وذهب.",
+        "en": "A handmade store for bags and decor, with a maroon-and-beige identity and a pearl-and-gold finish."
+    },
+    "href": "lume.html",
+    "workType": {
+        "ar": "هوية ومتجر إلكتروني",
+        "en": "Brand identity & online store"
+    },
+    "kind": "store"
+},
+
   {
       "slug": "vibmarket",
       "cover": "vibmarket-cover.jpg",
