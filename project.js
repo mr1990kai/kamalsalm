@@ -131,7 +131,10 @@
     var out = '<div class="pv-case-gallery">';
 
     if (videos.length) {
-      out += '<div class="case-video-frame" id="case-video-frame"><video id="case-video" muted loop playsinline controls preload="none" poster="' + esc(P.hero) + '">' +
+      var videoAttrs = P.videoClickOnly ? ' playsinline controls preload="none"' : ' muted loop playsinline controls preload="none"';
+      var frameAttrs = P.videoPortrait ? ' style="aspect-ratio:9/16"' : '';
+      var mediaAttrs = P.videoPortrait ? ' style="width:100%;height:100%;object-fit:cover;background:#111317"' : '';
+      out += '<div class="case-video-frame' + (P.videoPortrait ? ' is-portrait' : '') + '" id="case-video-frame"' + frameAttrs + '><video id="case-video"' + videoAttrs + mediaAttrs + ' poster="' + esc(P.videoPoster || P.hero) + '">' +
         videos.map(function (source) {
           var ext = source.split(".").pop().toLowerCase();
           return '<source src="' + esc(source) + '" type="video/' + (ext === "webm" ? "webm" : "mp4") + '">';
@@ -235,6 +238,7 @@
     video.addEventListener("error", function () {
       frame.hidden = true;
     });
+    if (P.videoClickOnly) return;
     if (!("IntersectionObserver" in window)) return;
     var saveData = navigator.connection && navigator.connection.saveData;
     var observer = new IntersectionObserver(function (entries) {
