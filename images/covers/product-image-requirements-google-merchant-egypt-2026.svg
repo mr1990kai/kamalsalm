@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">صورة المنتج اللي بتوقف ظهوره: قواعد جوجل للصور</title>
+<desc id="desc">غلاف تحريري لمقال عن متطلبات صور المنتجات في Merchant Center: الحجم والملء والممنوعات وصور المتغيرات.</desc>
+<rect width="1200" height="630" fill="#F3F2EE"/>
+<circle cx="1115" cy="52" r="220" fill="#D8B96A" opacity=".14"/>
+<circle cx="620" cy="610" r="150" fill="#B42318" opacity=".06"/>
+<rect x="64" y="58" width="468" height="514" rx="26" fill="#111"/>
+<path d="M90 94 H506" stroke="#4A4A4A" stroke-width="1"/>
+<text x="96" y="83" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#F3F2EE">KAMAL / FIELD NOTES</text>
+<g>
+  <rect x="112" y="146" width="372" height="210" rx="16" fill="#1B1B1B" stroke="#3A3A3A" stroke-width="1.5"/>
+  <rect x="146" y="180" width="304" height="142" rx="8" fill="#262626" stroke="#4A4A4A" stroke-width="1"/>
+  <rect x="196" y="208" width="204" height="86" rx="6" fill="#3A3A3A" stroke="#D8B96A" stroke-width="2"/>
+  <text x="298" y="260" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="18" font-weight="700" fill="#D8B96A">المنتج</text>
+  <text x="430" y="196" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#B42318">&#215;</text>
+  <text x="164" y="196" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#B42318">&#215;</text>
+  <text x="298" y="340" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="15" font-weight="700" fill="#9FB3A6">مفيش نص · مفيش لوجو · مفيش إطار</text>
+</g>
+<g>
+  <rect x="112" y="376" width="372" height="64" rx="12" fill="#B42318" opacity=".14"/>
+  <text x="298" y="404" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="20" font-weight="700" fill="#B42318">المنتج يملا 75&#8211;90%</text>
+  <text x="298" y="426" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="13" fill="#8A2E24">وجوجل ممكن تقص الصورة تلقائيًا</text>
+</g>
+<g>
+  <rect x="112" y="456" width="372" height="66" rx="12" fill="#1F2A22"/>
+  <text x="298" y="484" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#9FB3A6">500&#215;500 px</text>
+  <text x="298" y="508" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="13" fill="#7C8F84">حد أدنى من 31 يناير 2027</text>
+</g>
+<circle cx="492" cy="118" r="9" fill="#B42318"/>
+<rect x="810" y="106" width="300" height="44" rx="22" fill="#B42318"/>
+<text x="1080" y="135" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="19" font-weight="700" fill="#fff">التجارة الإلكترونية</text>
+<text x="1110" y="266" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="46" font-weight="700" fill="#111">صورة المنتج</text>
+<text x="1110" y="336" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="44" font-weight="700" fill="#111">اللي بتوقف ظهوره</text>
+<text x="1110" y="404" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="25" font-weight="700" fill="#B42318">قواعد جوجل الرسمية للصور</text>
+<path d="M650 508 H1110" stroke="#BDBDB6" stroke-width="2"/>
+<circle cx="668" cy="548" r="6" fill="#B42318"/>
+<circle cx="690" cy="548" r="6" fill="#D8B96A"/>
+<circle cx="712" cy="548" r="6" fill="#73877C"/>
+<text x="1110" y="554" text-anchor="end" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="#111">KAMAL ELNHAWRY</text>
+<text x="1110" y="582" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="16" fill="#595959">أفكار تسويقية من الواقع</text>
+</svg>
