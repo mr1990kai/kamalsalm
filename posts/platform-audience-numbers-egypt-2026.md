@@ -115,4 +115,4 @@
 - [تقرير Kantar 2026: ليه اختيار المنصات بقى أصعب رغم إن عندنا بيانات أكتر؟](https://kamalsalm.vercel.app/post.html?p=media-mix-confidence-kantar-2026)
 - [مقاييس الانتباه: الفرق بين إعلان اتعرض وإعلان اتشاف](https://kamalsalm.vercel.app/post.html?p=attention-metrics-media-buying-egypt-2026)
 - [تقرير TikTok Next 2026 بيقول إيه عن السلوك، وإيه اللي ماينفعش نستنتجه منه؟](https://kamalsalm.vercel.app/post.html?p=tiktok-next-2026-behavior-insights-egypt)
-- [هل الإعلان جاب مبيعات جديدة فعلًا، ولا أخد الفضل على مبيعات كانت هتحصل؟ (Conversion Lift)](https://kamalsalm.vercel.app/post.html?p=conversion-lift-incrementality-egypt-2026)
+- [إعلانك بيبيع فعلًا ولا بياخد كريدت على بيع كان هيحصل؟ دليل اختبارات الرفع](https://kamalsalm.vercel.app/post.html?p=incrementality-lift-tests-egypt-2026)
