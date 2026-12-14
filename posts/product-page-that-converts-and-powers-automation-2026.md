@@ -373,4 +373,4 @@ Google كمان بتنصح التجار إن بيانات المنتج تكون 
 
 - [تصميم العبوة مش لقطة حلوة: إزاي الشكل والخامة ووضوح المنتج يخدموا قرار الشراء؟](https://kamalsalm.vercel.app/post.html?p=packaging-design-shape-material-clarity-2026)
 - [لما العميل يسأل محرك البحث سؤال طويل بدل كلمتين، المحتوى لازم يجاوب على إيه؟](https://kamalsalm.vercel.app/post.html?p=long_search_queries_content_strategy-2026)
-- [هل الإعلان جاب مبيعات جديدة فعلًا، ولا أخد الفضل على مبيعات كانت هتحصل؟](https://kamalsalm.vercel.app/post.html?p=conversion-lift-incrementality-egypt-2026)
+- [إعلانك بيبيع فعلًا ولا بياخد كريدت على بيع كان هيحصل؟ دليل اختبارات الرفع](https://kamalsalm.vercel.app/post.html?p=incrementality-lift-tests-egypt-2026)
