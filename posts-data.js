@@ -114,11 +114,11 @@ window.POSTS = [
   {
     slug: "incrementality-lift-tests-egypt-2026",
     title: "إعلانك بيبيع فعلًا ولا بياخد كريدت على بيع كان هيحصل؟ دليل اختبارات الرفع (Incrementality)",
-    excerpt: "الفرق بين الإسناد والسببية: إزاي تقيس الرفع الحقيقي بإعلاناتك بأدوات جوجل وميتا (Conversion Lift، Geo، Holdback/Go-dark)، وإيه البديل اللي ينفع بميزانية مصرية صغيرة.",
+    excerpt: "الفرق بين الإسناد والزيادة الحقيقية بمثال رقمي، وأدوات الرفع في جوجل وميتا (Conversion Lift للمستخدمين والجغرافيا، Holdback وGo-dark وHeavy-up)، وتصميم اختبار في ثمانية خطوات، وبدائل تنفع بميزانية مصرية صغيرة، وإزاي تحوّل النتيجة لقرار ميزانية.",
     date: "2026-12-05",
     category: "الميديا باينج",
     lang: "ar",
-    read: 14,
+    read: 18,
     cover: 'images/covers/incrementality-lift-tests-egypt-2026.svg'
   },
   {
@@ -292,16 +292,6 @@ window.POSTS = [
     cover: 'images/covers/beyond-the-logo-distinctive-brand-assets-2026.svg'
   },
   {
-    slug: "one-great-ad-vs-creative-system-2026",
-    title: "إعلان واحد ممتاز ولا نظام إبداعي يقدر يعيش مع عشرات النسخ؟",
-    excerpt: "إزاي تحوّل إعلان ناجح لنظام إبداعي ينتج زوايا ونسخ متعددة من غير ما يفقد هوية البراند؟ دليل عملي لبناء الفرضيات واختبار الإبداع وقياس أثره على المبيعات.",
-    date: "2026-11-04",
-    category: "البراندينج",
-    lang: "ar",
-    read: 11,
-    cover: 'images/covers/one-great-ad-vs-creative-system-2026.svg'
-  },
-  {
     slug: "andrex-humour-effectiveness-2026",
     title: "هل الفكاهة بتبيع؟ اللي نتعلمه من حملة Andrex الفائزة بجائزة الفعالية",
     excerpt: "تحليل حملة Andrex البريطانية الفائزة بجائزة IPA للفعالية الإبداعية: إزاي ربطت الفكاهة بمشكلة حقيقية وقيمة المنتج، وإزاي تختبر الكوميديا وتقيس الربح بدل المشاهدات.",
@@ -323,12 +313,12 @@ window.POSTS = [
   },
   {
     slug: "brand-world-cohesive-campaign-2026",
-    title: "البراند اللي عنده عالم واضح: إزاي يحوّل الحملة من إعلان منفصل لتجربة متماسكة؟",
-    excerpt: "إزاي تبني عالمًا واضحًا للبراند يربط الإعلانات والمنتج وصفحة البيع وخدمة العملاء؟ دروس من حملات عالمية وخطة عملية لتجربة متماسكة تناسب المتاجر المصرية.",
+    title: "البراند اللي عنده عالم واضح: من إعلان منفصل لنظام إبداعي بيعيش مع عشرات النسخ",
+    excerpt: "إيه اللي يفضل ثابت وإيه اللي يتغير لما تحوّل إعلانًا ناجحًا لنظام إبداعي؟ أدلة من IPA وSystem1 وحالات Vacation وKitKat وIKEA، وخطوات بناء عالم براند ونظام اختبار يناسب المتاجر المصرية.",
     date: "2026-11-01",
     category: "البراندينج",
     lang: "ar",
-    read: 10,
+    read: 18,
     cover: 'images/covers/brand-world-cohesive-campaign-2026.svg'
   },
   {
@@ -440,16 +430,6 @@ window.POSTS = [
     lang: 'ar',
     read: 9,
     cover: 'images/covers/media-mix-confidence-kantar-2026.svg'
-  },
-  {
-    slug: 'conversion-lift-incrementality-egypt-2026',
-    title: 'هل الإعلان جاب مبيعات جديدة فعلًا، ولا أخد الفضل على مبيعات كانت هتحصل؟ (Conversion Lift)',
-    excerpt: 'إزاي تفرّق بين المبيعات اللي منصة الإعلان بتنسبها للحملة والمبيعات الإضافية اللي ماكنتش هتحصل من غيرها؟ شرح Conversion Lift، ومثال حسابي، وطرق اختبار تناسب أحجام مختلفة من المتاجر.',
-    date: '2026-10-21',
-    category: 'الميديا باينج',
-    lang: 'ar',
-    read: 9,
-    cover: 'images/covers/conversion-lift-incrementality-egypt-2026.svg'
   },
   {
     slug: 'contagious-brands-report-2026-egypt',
@@ -674,23 +654,13 @@ window.POSTS = [
     cover: 'images/covers/dieline-awards-2026-winners-revealed.svg'
   },
   {
-    slug: "brand-new-conference-speakers-announced",
-    title: "Brand New Conference 2026: إيه اللي نتعلمه من مؤتمر الهوية البصرية بعد ما خلص؟",
-    excerpt: "مراجعة لمؤتمر Brand New في ناشفيل بعد انعقاده في سبتمبر 2026، وكيف تستخدم جلساته ومشاريعه كتمرين لتحليل الاستراتيجية والهوية والتطبيق بدل جمع صور للإلهام فقط.",
-    date: "2026-10-28",
-    category: "البراندينج",
-    lang: "ar",
-    read: 5,
-    cover: 'images/covers/brand-new-conference-speakers-announced.svg'
-  },
-  {
     slug: "brand-new",
-    title: "Brand New: إزاي تستخدم مراجعات الهوية البصرية كمصدر تعلم، مش ككتالوج للتقليد؟",
-    excerpt: "طريقة عملية لقراءة مراجعات Brand New عبر السياق والاستراتيجية والشعار والأصول والتطبيق، وتحويل كل مشروع إلى درس تصميم قابل للاختبار بدل تقليد الشكل النهائي.",
+    title: "Brand New: إزاي تستخدم مراجعات الهوية البصرية ومؤتمرها كمصدر تعلم، مش كتالوج للتقليد؟",
+    excerpt: "طريقة عملية لقراءة مراجعات Brand New وجلسات مؤتمرها عبر السياق والاستراتيجية والشعار والأصول والتطبيق، وتحويل كل مشروع إلى درس تصميم قابل للاختبار بدل تقليد الشكل النهائي.",
     date: "2026-10-30",
     category: "التصميم",
     lang: "ar",
-    read: 6,
+    read: 9,
     cover: 'images/covers/brand-new.svg'
   },
   {
