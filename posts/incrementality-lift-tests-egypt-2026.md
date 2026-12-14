@@ -183,7 +183,6 @@
 
 ## مقالات مرتبطة من المدونة
 
-- [نموذج المزيج التسويقي (MMM): إزاي تعرف القناة اللي بتجيب بيع فعلًا](https://kamalsalm.vercel.app/post.html?p=data-driven-media-mix-modeling-egypt-2026)
 - [Conversions API والإشارات من السيرفر: ليه الكوكيز مش كفاية](https://kamalsalm.vercel.app/post.html?p=conversions-api-server-side-signals-egypt-2026)
 - [Performance Max: خريطة التحكم الكاملة قبل ما تسيبها تشتغل لوحدها](https://kamalsalm.vercel.app/post.html?p=performance-max-control-guide-egypt-2026)
 - [مقاييس الانتباه: إزاي تقيس حاجة أهم من المشاهدة](https://kamalsalm.vercel.app/post.html?p=attention-metrics-media-buying-egypt-2026)
