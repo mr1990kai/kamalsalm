@@ -334,6 +334,6 @@ Midlands](https://ipa.co.uk/knowledge/ipa-blog/showcasing-birmingham)
     الأداة؟](https://kamalsalm.vercel.app/post.html?p=from-prompts-to-ai-production-system-2026)
 -   [الشعار مش الأصل المميز الوحيد: إيه العناصر اللي بتخلّي الناس تتعرف
     على
-    البراند؟](https://kamalsalm.vercel.app/post.html?p=distinctive-brand-assets-beyond-logo-2026)
+    البراند؟](https://kamalsalm.vercel.app/post.html?p=beyond-the-logo-distinctive-brand-assets-2026)
 -   [المستهلك بيدور على القيمة، مش الخصم بس: إزاي تشرح قيمة
     البراند؟](https://kamalsalm.vercel.app/post.html?p=consumer-value-not-just-discount-2026)
