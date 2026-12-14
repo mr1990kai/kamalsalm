@@ -191,5 +191,5 @@ Andrex وSpecsavers مختلفتان في الفئة والجمهور وطبيع
 
 - [تسويق المؤثرين: إمتى التفاعل مؤشر مفيد وإمتى بيضللنا؟](https://kamalsalm.vercel.app/post.html?p=influencer-engagement-vs-business-results-2026)
 - [المستهلك بيدور على القيمة، مش الخصم بس: إزاي تشرح قيمة البراند؟](https://kamalsalm.vercel.app/post.html?p=consumer-value-not-just-discount-2026)
-- [هل الإعلان جاب مبيعات جديدة فعلًا، ولا أخد الفضل على مبيعات كانت هتحصل؟](https://kamalsalm.vercel.app/post.html?p=conversion-lift-incrementality-egypt-2026)
+- [إعلانك بيبيع فعلًا ولا بياخد كريدت على بيع كان هيحصل؟ دليل اختبارات الرفع](https://kamalsalm.vercel.app/post.html?p=incrementality-lift-tests-egypt-2026)
 - [لو محتواك معمول عشان يرضي الخوارزمية بس، إزاي هيبقى مفيد للناس؟](https://kamalsalm.vercel.app/post.html?p=content-for-people-not-algorithms-2026)
