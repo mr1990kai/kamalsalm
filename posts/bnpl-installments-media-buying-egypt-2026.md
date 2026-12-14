@@ -201,5 +201,5 @@
 - [ROAS كويس لكن البيزنس بيخسر: نحسب نقطة التعادل إزاي؟](https://kamalsalm.vercel.app/post.html?p=break-even-roas-contribution-margin-egypt-2026)
 - [الطلب اتسجل مش معناه اتسلّم: سلسلة الحقيقة في تقارير الإعلانات](https://kamalsalm.vercel.app/post.html?p=delivered-orders-not-order-count-2026)
 - [Conversions API: إزاي ترجّع لإعلاناتك الإشارات اللي بتضيع في الطريق](https://kamalsalm.vercel.app/post.html?p=conversions-api-server-side-signals-egypt-2026)
-- [هل الإعلان جاب مبيعات جديدة فعلًا، ولا أخد الفضل على مبيعات كانت هتحصل؟ (Conversion Lift)](https://kamalsalm.vercel.app/post.html?p=conversion-lift-incrementality-egypt-2026)
+- [إعلانك بيبيع فعلًا ولا بياخد كريدت على بيع كان هيحصل؟ دليل اختبارات الرفع](https://kamalsalm.vercel.app/post.html?p=incrementality-lift-tests-egypt-2026)
 - [عندك 10 آلاف جنيه لمتجر إلكتروني: تعمل بيهم إيه بالظبط؟](https://kamalsalm.vercel.app/post.html?p=what-to-do-with-10000-egp-ecommerce-test-2026)
