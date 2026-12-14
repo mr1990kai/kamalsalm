@@ -604,16 +604,6 @@ window.POSTS = [
     cover: 'images/covers/tiktok-shopping-ads-brand-awareness-egypt.svg'
   },
   {
-    slug: "wechat-mini-program-ecommerce-egypt",
-    title: "كيف تستخدم برنامج WeChat Mini Program لتسويق منتجاتك في مصر",
-    excerpt: "إزاي تستخدم برنامج WeChat Mini Program لتسويق منتجاتك في مصر، خطوة بخطوة، مع مثال عملي، قائمة مراجعة، وأخطاء شائعة تتجنبها.",
-    date: "2026-10-23",
-    category: "التجارة الإلكترونية",
-    lang: "ar",
-    read: 8,
-    cover: 'images/covers/wechat-mini-program-ecommerce-egypt.svg'
-  },
-  {
     slug: "how-to-leverage-shopify-multi-channel-fulfillment",
     title: "Shopify Multi-Channel Fulfillment: إيه اللي بتعمله خدمة Amazon فعلًا وإمتى تناسب متجرك؟",
     excerpt: "شرح دقيق لخدمة Amazon Multi-Channel Fulfillment وربطها بـShopify، ومتطلبات الأسواق المدعومة، والتكاليف والقيود التي يجب مراجعتها قبل بناء نموذج شحن دولي.",
@@ -642,16 +632,6 @@ window.POSTS = [
     lang: "ar",
     read: 7,
     cover: 'images/covers/building-brand-equity-through-storytelling-in-digital-content.svg'
-  },
-  {
-    slug: "data-driven-media-mix-modeling-egypt",
-    title: "نموذج مزيج إعلامي مستند للبيانات: دليل خطوة بخطوة لدمج بيانات جوجل أدز وميتا في مصر",
-    excerpt: "إزاي تجمع بيانات جوجل أدز وميتا وتستخدمها لتحديد الإنفاق الأمثل في مصر؟ دليل عملي خطوة بخطوة مع مثال عملي وقائمة تحقق لتطبيق النموذج في عملك.",
-    date: "2026-10-25",
-    category: "الميديا باينج",
-    lang: "ar",
-    read: 8,
-    cover: 'images/covers/data-driven-media-mix-modeling-egypt.svg'
   },
   {
     slug: "how-to-exploit-meta-advantage-plus-for-roas-in-egypt",
@@ -712,18 +692,6 @@ window.POSTS = [
     lang: "ar",
     read: 5,
     cover: 'images/covers/dieline-best-halloween-packaging-2026.svg'
-  },
-  {
-    slug: "contagious-brands-report-2026",
-    title: "تقرير Contagious Brands 2026: 45 براند عالمي، وإزاي نستخرج منهم أفكار قابلة للاختبار؟",
-    excerpt: "قراءة للمحاور التسعة في تقرير Contagious Brands 2026، مع توضيح أنه اختيار تحريري لا عينة إحصائية، وطريقة لتحويل أفكار التجربة والمنتج والمجتمع والقيمة إلى اختبارات محلية.",
-    date: "2026-11-01",
-    category: "البراندينج",
-    lang: "ar",
-    read: 7,
-    cover: 'images/covers/contagious-brands-report-2026.svg',
-    hiddenFromListing: true,
-    duplicateOf: "contagious-brands-report-2026-egypt"
   },
   {
     slug: "logo-design-tips-trends-2026",
