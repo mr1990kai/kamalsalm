@@ -104,7 +104,7 @@
 
 ## مقالات مرتبطة من المدونة
 
-- [هل الإعلان جاب مبيعات جديدة فعلًا، ولا أخد الفضل على مبيعات كانت هتحصل؟ (Conversion Lift)](https://kamalsalm.vercel.app/post.html?p=conversion-lift-incrementality-egypt-2026)
+- [إعلانك بيبيع فعلًا ولا بياخد كريدت على بيع كان هيحصل؟ دليل اختبارات الرفع](https://kamalsalm.vercel.app/post.html?p=incrementality-lift-tests-egypt-2026)
 - [ROAS كويس لكن البيزنس بيخسر: نحسب نقطة التعادل إزاي؟](https://kamalsalm.vercel.app/post.html?p=break-even-roas-contribution-margin-egypt-2026)
-- [إعلان واحد ممتاز ولا نظام إبداعي يقدر يعيش مع عشرات النسخ؟](https://kamalsalm.vercel.app/post.html?p=one-great-ad-vs-creative-system-2026)
+- [البراند اللي عنده عالم واضح: من إعلان منفصل لنظام إبداعي بيعيش مع عشرات النسخ](https://kamalsalm.vercel.app/post.html?p=brand-world-cohesive-campaign-2026)
 - [تقرير Kantar 2026: ليه اختيار المنصات بقى أصعب رغم إن عندنا بيانات أكتر؟](https://kamalsalm.vercel.app/post.html?p=media-mix-confidence-kantar-2026)
