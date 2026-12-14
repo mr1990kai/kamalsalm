@@ -339,10 +339,6 @@ U.S. داخل متجر تابع لعلامة أخرى، مع إطلاق مخطط
 
 ## روابط داخلية مقترحة
 
--   [المستهلك بيدور على القيمة، مش الخصم بس: إزاي تشرح قيمة
-    البراند؟](https://kamalsalm.vercel.app/post.html?p=consumer-value-not-just-discount-2026)
--   [تصميم العبوة مش لقطة حلوة: إزاي الشكل والخامة ووضوح المنتج يخدموا
-    قرار
-    الشراء؟](https://kamalsalm.vercel.app/post.html?p=packaging-design-shape-material-clarity-2026)
--   [لو محتواك معمول عشان يرضي الخوارزمية بس، إزاي هيبقى مفيد
-    للناس؟](https://kamalsalm.vercel.app/post.html?p=content-for-people-not-algorithms-2026)
+-   [المستهلك بيدور على القيمة، مش الخصم بس: إزاي تشرح قيمة البراند؟](https://kamalsalm.vercel.app/post.html?p=consumer-value-not-just-discount-2026)
+-   [تصميم العبوة مش لقطة حلوة: إزاي الشكل والخامة ووضوح المنتج يخدموا قرار الشراء؟](https://kamalsalm.vercel.app/post.html?p=packaging-design-shape-material-clarity-2026)
+-   [لو محتواك معمول عشان يرضي الخوارزمية بس، إزاي هيبقى مفيد للناس؟](https://kamalsalm.vercel.app/post.html?p=content-for-people-not-algorithms-2026)
