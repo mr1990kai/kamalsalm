@@ -102,5 +102,5 @@
 
 - [الإعلان جاب 200 أوردر… بس مين فيهم وصل؟ مقياس «سلسلة الحقيقة» للتجارة بالـCOD](https://kamalsalm.vercel.app/post.html?p=delivered-orders-not-order-count-2026)
 - [إعلانات Click-to-WhatsApp: الإعلان بيفتح الشات.. والرد هو اللي بيبيع](https://kamalsalm.vercel.app/post.html?p=click-to-whatsapp-ads-egypt-2026)
-- [هل الإعلان جاب مبيعات جديدة فعلًا، ولا أخد الفضل على مبيعات كانت هتحصل؟ (Conversion Lift)](https://kamalsalm.vercel.app/post.html?p=conversion-lift-incrementality-egypt-2026)
+- [إعلانك بيبيع فعلًا ولا بياخد كريدت على بيع كان هيحصل؟ دليل اختبارات الرفع](https://kamalsalm.vercel.app/post.html?p=incrementality-lift-tests-egypt-2026)
 - [مقاييس الانتباه: الفرق بين إعلان اتعرض وإعلان اتشاف](https://kamalsalm.vercel.app/post.html?p=attention-metrics-media-buying-egypt-2026)
