@@ -113,4 +113,3 @@
 
 - [Conversions API: إزاي ترجّع لإعلاناتك الإشارات اللي بتضيع في الطريق](https://kamalsalm.vercel.app/post.html?p=conversions-api-server-side-signals-egypt-2026)
 - [إعلانك بيبيع فعلًا ولا بياخد كريدت على بيع كان هيحصل؟ دليل اختبارات الرفع](https://kamalsalm.vercel.app/post.html?p=incrementality-lift-tests-egypt-2026)
-- [نموذج مزيج إعلامي مستند للبيانات: دليل خطوة بخطوة لدمج بيانات جوجل أدز وميتا](https://kamalsalm.vercel.app/post.html?p=data-driven-media-mix-modeling-egypt)
