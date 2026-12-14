@@ -102,5 +102,5 @@
 
 - [22 مليون على سناب و22 مليون على إنستجرام: ليه الرقمين مش نفس الحجم؟](https://kamalsalm.vercel.app/post.html?p=platform-audience-numbers-egypt-2026)
 - [تقرير Kantar 2026: ليه اختيار المنصات بقى أصعب رغم إن عندنا بيانات أكتر؟](https://kamalsalm.vercel.app/post.html?p=media-mix-confidence-kantar-2026)
-- [هل الإعلان جاب مبيعات جديدة فعلًا، ولا أخد الفضل على مبيعات كانت هتحصل؟ (Conversion Lift)](https://kamalsalm.vercel.app/post.html?p=conversion-lift-incrementality-egypt-2026)
+- [إعلانك بيبيع فعلًا ولا بياخد كريدت على بيع كان هيحصل؟ دليل اختبارات الرفع](https://kamalsalm.vercel.app/post.html?p=incrementality-lift-tests-egypt-2026)
 - [أربع أسئلة بتحسم خطة نمو التحويلات قبل ما تزود الميزانية](https://kamalsalm.vercel.app/post.html?p=conversion-growth-four-questions-2026)
