@@ -102,7 +102,7 @@
 
 قبل ما تحتفل بارتفاع التحويلات، اسأل: بنقيس إيه؟ هل الإعلان خلق طلبًا إضافيًا؟ كام من الطلبات اتحقق فعلًا؟ وهل فضل منها هامش ربح بعد كل التكاليف؟ وهل نقدر نكرر النتيجة؟
 
-الإجابة عن الأسئلة دي هي اللي تفرق بين حملة بتحسن شكل التقرير وبيزنس بينمو فعلًا. ولو عايز تقرأ بشكل أعمق عن قياس الزيادة الإضافية، راجع مقال [Conversion Lift](https://kamalsalm.vercel.app/post.html?p=conversion-lift-incrementality-egypt-2026)، وعن الربحية راجع [نقطة تعادل ROAS](https://kamalsalm.vercel.app/post.html?p=break-even-roas-contribution-margin-egypt-2026).
+الإجابة عن الأسئلة دي هي اللي تفرق بين حملة بتحسن شكل التقرير وبيزنس بينمو فعلًا. ولو عايز تقرأ بشكل أعمق عن قياس الزيادة الإضافية، راجع مقال [اختبارات الرفع (Incrementality)](https://kamalsalm.vercel.app/post.html?p=incrementality-lift-tests-egypt-2026)، وعن الربحية راجع [نقطة تعادل ROAS](https://kamalsalm.vercel.app/post.html?p=break-even-roas-contribution-margin-egypt-2026).
 
 ---
 
