@@ -130,4 +130,4 @@ Customer Match أداة قوية لأنها بتبدأ من ناس اشتروا 
 - [الإعلان جاب 200 أوردر… بس مين فيهم وصل؟ مقياس «سلسلة الحقيقة» للتجارة بالـCOD](https://kamalsalm.vercel.app/post.html?p=delivered-orders-not-order-count-2026)
 - [الديسبلاي بتنتقل لـ Demand Gen: جهّز كامبينزك قبل ما تتنقل لوحدها](https://kamalsalm.vercel.app/post.html?p=demand-gen-display-migration-egypt-2026)
 - [السلة المتروكة: 7 من كل 10 بيسيبوا قبل الدفع، والسبب مش السعر](https://kamalsalm.vercel.app/post.html?p=cart-abandonment-checkout-egypt-2026)
-- [هل الإعلان جاب مبيعات جديدة فعلًا، ولا أخد الفضل على مبيعات كانت هتحصل؟ (Conversion Lift)](https://kamalsalm.vercel.app/post.html?p=conversion-lift-incrementality-egypt-2026)
+- [إعلانك بيبيع فعلًا ولا بياخد كريدت على بيع كان هيحصل؟ دليل اختبارات الرفع](https://kamalsalm.vercel.app/post.html?p=incrementality-lift-tests-egypt-2026)
