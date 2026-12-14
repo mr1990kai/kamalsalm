@@ -2,6 +2,26 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "meta-ab-tests-divergent-delivery-egypt-2026",
+    title: "اختبار A/B على ميتا مش اختبار عادل: الجمهور بيختلف بين النسخ",
+    excerpt: "بحث بشراكة باحثين من ميتا قاس التوصيل المتباين على 3,204 اختبار رفع و181,890 اختبار A/B: الرفع سليم سببيًا، والـA/B فيه اختلال واضح لأن الخوارزمية بتوصّل كل نسخة لشريحة مختلفة. وإعدادات الحملة بتقلله من غير ما تلغيه.",
+    date: "2026-12-14",
+    category: "الميديا باينج",
+    lang: "ar",
+    read: 11,
+    cover: 'images/covers/meta-ab-tests-divergent-delivery-egypt-2026.svg'
+  },
+  {
+    slug: "executive-personal-brand-corporate-performance-egypt-2026",
+    title: "البراند الشخصي للمؤسس بيتحسب في أداء الشركة؟ اللي دراسة على 3,702 شركة لقيته",
+    excerpt: "دراسة في Journal of Business Research على 3,702 شركة صينية: البراند الشخصي أونلاين للمديرين بيأثر إيجابًا على أداء الشركة، والظهور والانتباه بُعدين مستقلين، وسمعة الشركة هي الوسيط. ومعاها حدود الدراسة وإزاي تقيس بنفسك.",
+    date: "2026-12-14",
+    category: "التسويق",
+    lang: "ar",
+    read: 11,
+    cover: 'images/covers/executive-personal-brand-corporate-performance-egypt-2026.svg'
+  },
+  {
     slug: "utm-tracking-campaign-reporting-egypt-2026",
     title: "الترافيك بيظهر Direct؟ الوسم (UTM) اللي بيكسر تقاريرك",
     excerpt: "التلاتة الإلزامية source وmedium وcampaign، وقواعد التسمية الرسمية (مصدر لكل منصة، وسيط لكل قناة، اسم حملة مطابق)، وبرامترات مش بتظهر في GA4 خالص، والإحالات غير المرغوبة (٥٠ لكل data stream)، وأخطاء الوسم الشائعة في السوق المصري.",
