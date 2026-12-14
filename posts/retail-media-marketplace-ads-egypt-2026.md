@@ -162,5 +162,5 @@
 
 - [الإعلان جاب 200 أوردر… بس مين فيهم وصل؟ مقياس «سلسلة الحقيقة» للتجارة بالـCOD](https://kamalsalm.vercel.app/post.html?p=delivered-orders-not-order-count-2026)
 - [ROAS كويس لكن البيزنس بيخسر: نحسب نقطة التعادل إزاي؟](https://kamalsalm.vercel.app/post.html?p=break-even-roas-contribution-margin-egypt-2026)
-- [هل الإعلان جاب مبيعات جديدة فعلًا، ولا أخد الفضل على مبيعات كانت هتحصل؟](https://kamalsalm.vercel.app/post.html?p=conversion-lift-incrementality-egypt-2026)
+- [إعلانك بيبيع فعلًا ولا بياخد كريدت على بيع كان هيحصل؟ دليل اختبارات الرفع](https://kamalsalm.vercel.app/post.html?p=incrementality-lift-tests-egypt-2026)
 - [صفحة المنتج اللي تقنع العميل وتساعد الأتمتة في نفس الوقت: إيه المعلومات اللازمة؟](https://kamalsalm.vercel.app/post.html?p=product-page-that-converts-and-powers-automation-2026)
