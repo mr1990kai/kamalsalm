@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">الشيك أوت بتاعك 11 خانة</title>
+<desc id="desc">غلاف تحريري: متوسط الشيك أوت 5.1 خطوة و11.3 خانة، و17% سابوا بسبب التعقيد.</desc>
+<rect width="1200" height="630" fill="#F3F2EE"/>
+<circle cx="1115" cy="52" r="220" fill="#D8B96A" opacity=".14"/>
+<circle cx="620" cy="610" r="150" fill="#B42318" opacity=".06"/>
+<rect x="64" y="58" width="468" height="514" rx="26" fill="#111"/>
+<path d="M90 94 H506" stroke="#4A4A4A" stroke-width="1"/>
+<text x="96" y="83" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#F3F2EE">KAMAL / FIELD NOTES</text>
+<g>
+  <rect x="104" y="120" width="176" height="26" rx="6" fill="#1B1B1B" stroke="#3A3A3A" stroke-width="1"/>
+  <rect x="292" y="120" width="188" height="26" rx="6" fill="#1B1B1B" stroke="#3A3A3A" stroke-width="1"/>
+  <rect x="104" y="156" width="176" height="26" rx="6" fill="#1B1B1B" stroke="#3A3A3A" stroke-width="1"/>
+  <rect x="292" y="156" width="188" height="26" rx="6" fill="#1B1B1B" stroke="#3A3A3A" stroke-width="1"/>
+  <rect x="104" y="192" width="376" height="26" rx="6" fill="#1B1B1B" stroke="#3A3A3A" stroke-width="1"/>
+  <rect x="104" y="228" width="376" height="26" rx="6" fill="#1B1B1B" stroke="#3A3A3A" stroke-width="1"/>
+  <rect x="104" y="264" width="376" height="26" rx="6" fill="#B42318" opacity=".45" stroke="#B42318" stroke-width="1"/>
+  <text x="470" y="283" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="11" fill="#F3F2EE">Address Line 2؟</text>
+  <rect x="104" y="300" width="376" height="26" rx="6" fill="#1B1B1B" stroke="#3A3A3A" stroke-width="1"/>
+</g>
+<g>
+  <rect x="104" y="344" width="376" height="80" rx="12" fill="#1F2A22"/>
+  <text x="292" y="378" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#D8B96A">11.3 fields · 5.1 steps</text>
+  <text x="292" y="404" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="12" fill="#7C8F84">متوسط الشيك أوت في فحص 2024</text>
+</g>
+<g>
+  <rect x="104" y="440" width="376" height="62" rx="12" fill="#B42318" opacity=".14"/>
+  <text x="292" y="480" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="14" font-weight="700" fill="#B42318">17% سابوا بسبب تعقيد الشيك أوت</text>
+</g>
+<g>
+  <rect x="104" y="514" width="376" height="36" rx="10" fill="#1B1B1B" stroke="#3A3A3A" stroke-width="1.5"/>
+  <text x="292" y="538" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="12" fill="#9FB3A6">89% من المواقع عندها خانتين للاسم</text>
+</g>
+<circle cx="492" cy="118" r="9" fill="#B42318"/>
+<rect x="770" y="106" width="330" height="44" rx="22" fill="#B42318"/>
+<text x="1080" y="135" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="19" font-weight="700" fill="#fff">التجارة الإلكترونية</text>
+<text x="1110" y="266" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="42" font-weight="700" fill="#111">الشيك أوت بتاعك</text>
+<text x="1110" y="336" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="42" font-weight="700" fill="#111">11 خانة</text>
+<text x="1110" y="404" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="24" font-weight="700" fill="#B42318">والعميل بيسيب من هنا</text>
+<path d="M650 508 H1110" stroke="#BDBDB6" stroke-width="2"/>
+<circle cx="668" cy="548" r="6" fill="#B42318"/>
+<circle cx="690" cy="548" r="6" fill="#D8B96A"/>
+<circle cx="712" cy="548" r="6" fill="#73877C"/>
+<text x="1110" y="554" text-anchor="end" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="#111">KAMAL ELNHAWRY</text>
+<text x="1110" y="582" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="16" fill="#595959">أفكار تسويقية من الواقع</text>
+</svg>
