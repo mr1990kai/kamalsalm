@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">الشعار المقلوب بيشد الانتباه وبيقلل الشراء</title>
+<desc id="desc">غلاف تحريري عن بحث في أربع تجارب: الشعار المقلوب بيقلل التفضيل ونية الشراء.</desc>
+<rect width="1200" height="630" fill="#F3F2EE"/>
+<circle cx="1115" cy="52" r="220" fill="#D8B96A" opacity=".14"/>
+<circle cx="620" cy="610" r="150" fill="#B42318" opacity=".06"/>
+<rect x="64" y="58" width="468" height="514" rx="26" fill="#111"/>
+<path d="M90 94 H506" stroke="#4A4A4A" stroke-width="1"/>
+<text x="96" y="83" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#F3F2EE">KAMAL / FIELD NOTES</text>
+<g>
+  <rect x="112" y="118" width="100" height="90" rx="12" fill="#1B1B1B" stroke="#9FB3A6" stroke-width="2"/>
+  <circle cx="162" cy="152" r="16" fill="#9FB3A6"/>
+  <rect x="138" y="178" width="48" height="7" rx="3.5" fill="#9FB3A6"/>
+  <text x="162" y="228" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="11" fill="#7C8F84">عادي</text>
+  <rect x="240" y="118" width="100" height="90" rx="12" fill="#1B1B1B" stroke="#B42318" stroke-width="2"/>
+  <g transform="rotate(180 290 163)">
+    <circle cx="290" cy="152" r="16" fill="#B42318"/>
+    <rect x="266" y="178" width="48" height="7" rx="3.5" fill="#B42318"/>
+  </g>
+  <text x="290" y="228" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="11" fill="#8A2E24">مقلوب</text>
+</g>
+<g>
+  <rect x="104" y="246" width="376" height="30" rx="8" fill="#1F2A22"/>
+  <text x="466" y="266" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="12" fill="#9FB3A6">غير متوقع</text>
+  <rect x="104" y="284" width="376" height="30" rx="8" fill="#2A2A2A"/>
+  <text x="466" y="304" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="12" fill="#C9C9C9">إدراك التمرد</text>
+  <rect x="104" y="322" width="376" height="30" rx="8" fill="#B42318" opacity=".22"/>
+  <text x="466" y="342" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="12" fill="#B42318">نية شراء أقل</text>
+</g>
+<g>
+  <rect x="104" y="366" width="376" height="88" rx="12" fill="#1B1B1B" stroke="#3A3A3A" stroke-width="1.5"/>
+  <text x="292" y="394" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#D8B96A">4 experiments</text>
+  <text x="292" y="418" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="12" fill="#8E8E8E">تفضيل أقل للشعار المقلوب في اختيار بين منتجين</text>
+  <text x="292" y="440" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="12" fill="#6E6E6E">والتأثير أقوى عند المستهلك الأكثر محافظة</text>
+</g>
+<g>
+  <rect x="104" y="464" width="376" height="94" rx="12" fill="#1B1B1B" stroke="#3A3A3A" stroke-width="1.5"/>
+  <text x="292" y="492" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="14" font-weight="700" fill="#F3F2EE">الشعار مش مساحة تجريب</text>
+  <text x="292" y="516" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="12" fill="#8E8E8E">جرّب في الكامبين والصور والفيديو</text>
+  <text x="292" y="540" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#6E6E6E">JRCS 2026</text>
+</g>
+<circle cx="492" cy="118" r="9" fill="#B42318"/>
+<rect x="810" y="106" width="290" height="44" rx="22" fill="#B42318"/>
+<text x="1080" y="135" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="19" font-weight="700" fill="#fff">البراندينج</text>
+<text x="1110" y="266" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="44" font-weight="700" fill="#111">الشعار المقلوب</text>
+<text x="1110" y="336" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="40" font-weight="700" fill="#111">بيقلل الشراء</text>
+<text x="1110" y="404" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="24" font-weight="700" fill="#B42318">حتى لو شد الانتباه</text>
+<path d="M650 508 H1110" stroke="#BDBDB6" stroke-width="2"/>
+<circle cx="668" cy="548" r="6" fill="#B42318"/>
+<circle cx="690" cy="548" r="6" fill="#D8B96A"/>
+<circle cx="712" cy="548" r="6" fill="#73877C"/>
+<text x="1110" y="554" text-anchor="end" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="#111">KAMAL ELNHAWRY</text>
+<text x="1110" y="582" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="16" fill="#595959">أفكار تسويقية من الواقع</text>
+</svg>
