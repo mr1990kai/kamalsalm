@@ -2,6 +2,26 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "inverted-logo-backfire-egypt-2026",
+    title: "الشعار المقلوب بيشد الانتباه… وبيقلل الشراء",
+    excerpt: "أربع تجارب في Journal of Retailing and Consumer Services: الشعار المقلوب بيقلل التفضيل ونية الشراء، لأن غير المتوقع بيزوّد إحساس التمرد. والتأثير أقوى عند المستهلك الأكثر محافظة. وإمتى ممكن تستخدمه كأداة حملة مش هوية.",
+    date: "2026-12-16",
+    category: "البراندينج",
+    lang: "ar",
+    read: 9,
+    cover: 'images/covers/inverted-logo-backfire-egypt-2026.svg'
+  },
+  {
+    slug: "carousel-ads-instagram-egypt-2026",
+    title: "الكاروسيل بيمسك الانتباه… بس مش لأي براند",
+    excerpt: "أربع دراسات في International Journal of Advertising: الكاروسيل المفعّل بيزود الانتباه وافتكار البراند مقارنة بالصيغ التانية، والكاروسيل الأطول بيشد أكتر، والتفعيل نفسه مرتبط بقوة البراند. ومعاها إزاي تبني كروت بتخلّي العميل يسحب.",
+    date: "2026-12-16",
+    category: "الميديا باينج",
+    lang: "ar",
+    read: 10,
+    cover: 'images/covers/carousel-ads-instagram-egypt-2026.svg'
+  },
+  {
     slug: "mobile-ux-benchmark-egypt-2026",
     title: "موقعك على الموبايل كله متوسط… ومحدش واخد باله",
     excerpt: "فحص Baymard 2026 على 150+ موقع متجر و71 ألف عنصر UX: 75% من مواقع الموبايل تقييمها «متوسط»، و95% «متوسط أو مقبول»، وموقع واحد بس «جيد». ومعاها 5 حاجات تفحصها بنفسك النهاردة.",
