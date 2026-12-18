@@ -136,6 +136,14 @@ header.is-pilled {
   font-size: .82rem;
   color: var(--pv-muted);
 }
+.case-quote-shot {
+  margin: 14px 0 0;
+  border: 1px solid var(--pv-line);
+  border-radius: var(--pv-radius);
+  overflow: hidden;
+  background: var(--pv-white);
+}
+.case-quote-shot img { display: block; width: 100%; height: auto; cursor: zoom-in; }
 
 /* ------------------------------------------------------------------- CTA */
 .case-cta { padding: 0 clamp(18px, 6vw, 90px); max-width: 1280px; margin: clamp(70px, 9vw, 120px) auto 0; }

@@ -85,6 +85,10 @@
     if (P.review && P.review.quote) {
       quote = '<blockquote class="case-quote"><p>' + paired(P.review.quote) + '</p>' +
         (P.review.author ? '<cite>' + paired(P.review.author) + '</cite>' : '') + '</blockquote>';
+      if (P.review.image) {
+        quote += '<figure class="case-quote-shot"><img src="' + esc(P.review.image) + '" alt="' +
+          esc((P.review.author && P.review.author.en) || "Client feedback") + ' review" loading="lazy" data-lightbox onerror="this.remove()"></figure>';
+      }
     }
 
     var meta = [
