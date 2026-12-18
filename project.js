@@ -86,8 +86,10 @@
       quote = '<blockquote class="case-quote"><p>' + paired(P.review.quote) + '</p>' +
         (P.review.author ? '<cite>' + paired(P.review.author) + '</cite>' : '') + '</blockquote>';
       if (P.review.image) {
-        quote += '<figure class="case-quote-shot"><img src="' + esc(P.review.image) + '" alt="' +
-          esc((P.review.author && P.review.author.en) || "Client feedback") + ' review" loading="lazy" data-lightbox onerror="this.remove()"></figure>';
+        quote += '<figure class="case-quote-shot" style="margin:14px 0 0;border:1px solid var(--pv-line);border-radius:var(--pv-radius);overflow:hidden;background:var(--pv-white)">' +
+          '<img src="' + esc(P.review.image) + '" alt="' + esc((P.review.author && P.review.author.en) || "Client feedback") +
+          ' review" loading="lazy" data-lightbox onerror="this.remove()" style="display:block;width:100%;height:auto;cursor:zoom-in">' +
+          '</figure>';
       }
     }
 
