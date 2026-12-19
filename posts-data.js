@@ -2,6 +2,16 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "personal-brand-equity-hiring-egypt-2026",
+    title: "براندك الشخصي وقرار اختيارك: المصداقية هي اللي بتتكلم",
+    excerpt: "Journal of Brand Management: البراند الشخصي بيتنبأ بقرار التوظيف والاختيار، والمصداقية هي الوسيط، والمؤهل بيقلل أثر البراند لما يكون قوي. يعني البراند إشارة بتشتغل أكتر لما المعلومات ناقصة، مش بديل عن الشغل.",
+    date: "2026-12-19",
+    category: "التسويق",
+    lang: "ar",
+    read: 9,
+    cover: 'images/covers/personal-brand-equity-hiring-egypt-2026.svg'
+  },
+  {
     slug: "packaging-redesign-familiarity-egypt-2026",
     title: "تحديث العبوة: 58% من المسوّقين بيعملوه بهدف التحديث نفسه",
     excerpt: "Journal of Retailing and Consumer Services (2026): تحديث العبوة بيأثر على نية الشراء عبر الألفة والإعجاب والأصول المميزة، و58% من المسوّقين حدّثوا بهدف التحديث. إزاي تحمي التعرف قبل الطباعة.",
