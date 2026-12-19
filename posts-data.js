@@ -2,6 +2,26 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "packaging-redesign-familiarity-egypt-2026",
+    title: "تحديث العبوة: 58% من المسوّقين بيعملوه بهدف التحديث نفسه",
+    excerpt: "Journal of Retailing and Consumer Services (2026): تحديث العبوة بيأثر على نية الشراء عبر الألفة والإعجاب والأصول المميزة، و58% من المسوّقين حدّثوا بهدف التحديث. إزاي تحمي التعرف قبل الطباعة.",
+    date: "2026-12-19",
+    category: "البراندينج",
+    lang: "ar",
+    read: 9,
+    cover: 'images/covers/packaging-redesign-familiarity-egypt-2026.svg'
+  },
+  {
+    slug: "tiktok-creator-vs-brand-account-sounds-egypt-2026",
+    title: "مين ينشر الفيديو على تيك توك وإيه اللي شغال: دراسة على 634 مشارك",
+    excerpt: "Journal of Interactive Advertising (2026): المراجعة الصوتية بتشتغل أحسن من حساب المؤثر، والعرض البصري بالموسيقى بيتقبل من حساب الشركة، والطريق هو التفاعل شبه الاجتماعي. عينتان 251 و383.",
+    date: "2026-12-19",
+    category: "الميديا باينج",
+    lang: "ar",
+    read: 9,
+    cover: 'images/covers/tiktok-creator-vs-brand-account-sounds-egypt-2026.svg'
+  },
+  {
     slug: "autocomplete-search-egypt-2026",
     title: "البحث التلقائي: موجود في 80% من المتاجر، و19% بس بتنفّذه صح",
     excerpt: "بنشمارك Baymard: البحث التلقائي في 80% من المتاجر و19% بس بتنفّذ كل التفاصيل صح. تسعة أنماط تصميم بتفرق، وترجمة لمتجر مصري: التهجئة العربية، الخلط بين العربي والإنجليزي، والموبايل.",
