@@ -2,6 +2,36 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "payment-methods-checkout-egypt-2026",
+    title: "طرق الدفع في صفحة الدفع: 21% من المتاجر فيها مشكلة",
+    excerpt: "Baymard: 21% من المتاجر فيها مشكلة في عرض خيارات الدفع، وأغلبها نقص في الخيارات نفسها مش في التصميم. إزاي ترتب الخيارات في مصر: الكاش أولًا، والمحافظ والتقسيط حسب جمهورك.",
+    date: "2026-12-19",
+    category: "التجارة الإلكترونية",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/payment-methods-checkout-egypt-2026.svg'
+  },
+  {
+    slug: "mobile-product-image-gestures-egypt-2026",
+    title: "الزووم على الموبايل: 40% من المتاجر الكبيرة مش بتدعمه",
+    excerpt: "Baymard: بنشمارك على 50 متجر موبايل أمريكي كبير، 40% منهم مش بتدعم pinch أو double-tap أو swipe في صور المنتج. إصلاحات تقنية بسيطة وأثرها على الإرجاع.",
+    date: "2026-12-19",
+    category: "التجارة الإلكترونية",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/mobile-product-image-gestures-egypt-2026.svg'
+  },
+  {
+    slug: "mobile-main-navigation-categories-egypt-2026",
+    title: "القايمة على الموبايل: 33% من المتاجر بتصعّب الوصول للمنتجات",
+    excerpt: "Baymard: عرض أقسام المنتجات كعناصر مستوى أول في قايمة الموبايل بيحل مشكلة الوصول للمنتجات عند 33% من المتاجر. ترتيب عملي للأقسام في متجر مصري.",
+    date: "2026-12-19",
+    category: "التجارة الإلكترونية",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/mobile-main-navigation-categories-egypt-2026.svg'
+  },
+  {
     slug: "personal-brand-equity-hiring-egypt-2026",
     title: "براندك الشخصي وقرار اختيارك: المصداقية هي اللي بتتكلم",
     excerpt: "Journal of Brand Management: البراند الشخصي بيتنبأ بقرار التوظيف والاختيار، والمصداقية هي الوسيط، والمؤهل بيقلل أثر البراند لما يكون قوي. يعني البراند إشارة بتشتغل أكتر لما المعلومات ناقصة، مش بديل عن الشغل.",
