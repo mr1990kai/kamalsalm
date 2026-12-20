@@ -2,6 +2,16 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "founder-narrative-authenticity-attachment-egypt-2026",
+    title: "قصة المؤسس بتبني ارتباط، بشرط: الصدق مش الشكل",
+    excerpt: "Technology in Society (2026): أصالة سرد المؤسس بترفع الارتباط بالبراند عبر مسار عاطفي 58.2% ومسار معرفي 41.8%، والشك بيضعّف العاطفي ونوع المنتج بيقوّي المعرفي. العينات: 251 و302 و312 و448 و120.",
+    date: "2026-12-20",
+    category: "التسويق",
+    lang: "ar",
+    read: 9,
+    cover: 'images/covers/founder-narrative-authenticity-attachment-egypt-2026.svg'
+  },
+  {
     slug: "brand-circularity-attitudes-egypt-2026",
     title: "الدائرية في البراند بتغيّر الاتجاه: دراسة على 588 مشارك",
     excerpt: "Sustainability (2026): إدراك دائرية البراند بيحسّن الاتجاه العقلاني والعاطفي. العقلاني بيوصل للنية السلوكية مباشرة، والعاطفي مباشرة وعبر الارتباط الشخصي. ثلاث فئات منتجات وستة براندات، وترجمة لمتجر مصري.",
