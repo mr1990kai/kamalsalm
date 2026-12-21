@@ -9,7 +9,7 @@ window.POSTS = [
     category: "البراندينج",
     lang: "ar",
     read: 8,
-    cover: 'images/covers/brand-purpose-criticism-forgiveness-egypt-2026.svg'
+    cover: 'images/covers/brand-purpose-criticism-forgiveness-egypt-2026-cover.svg'
   },
   {
     slug: "meta-toluna-short-form-creative-egypt-2026",
@@ -19,7 +19,7 @@ window.POSTS = [
     category: "الميديا باينج",
     lang: "ar",
     read: 8,
-    cover: 'images/covers/meta-toluna-short-form-creative-egypt-2026.svg'
+    cover: 'images/covers/meta-toluna-short-form-creative-egypt-2026-cover.svg'
   },
   {
     slug: "product-filters-five-types-egypt-2026",
