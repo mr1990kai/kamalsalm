@@ -40,7 +40,7 @@
 <rect x="810" y="106" width="290" height="44" rx="22" fill="#1F5C4A"/>
 <text x="1080" y="135" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="19" font-weight="700" fill="#fff">الميديا باينج</text>
 <text x="1110" y="266" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="40" font-weight="700" fill="#111">الفيديو القصير</text>
-<text x="1110" y="336" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="34" font-weight="700" fill="#111">على ميتا/text>
+<text x="1110" y="336" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="34" font-weight="700" fill="#111">على ميتا</text>
 <text x="1110" y="392" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="22" font-weight="700" fill="#111">البراند قبل التشويق</text>
 <text x="1110" y="448" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Arial,Tahoma,sans-serif" font-size="22" font-weight="700" fill="#1F5C4A">Meta x Toluna 2026</text>
 <path d="M650 508 H1110" stroke="#BDBDB6" stroke-width="2"/>
