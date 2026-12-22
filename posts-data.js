@@ -2,6 +2,26 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "nostalgic-ads-brand-recall-egypt-2026",
+    title: "الإعلان الحنيني وتذكّر الاسم: الذكرى قبل المعلومات",
+    excerpt: "Psychology & Marketing (2025): ثلاث تجارب على 12-16 براند — الإعلان الحنيني بيرفع تذكّر اسم البراند أكتر من الإعلان المعلوماتي، والأثر أقوى لما تكون الذكريات السابقة قوية، وظهر في فئتين عمريتين.",
+    date: "2026-12-22",
+    category: "البراندينج",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/nostalgic-ads-brand-recall-egypt-2026.svg'
+  },
+  {
+    slug: "tiktok-shop-live-commerce-impulse-egypt-2026",
+    title: "TikTok Shop والشراء الاندفاعي: المحتوى أولًا",
+    excerpt: "Innovative Marketing (2026): 576 مستخدمًا في إندونيسيا — التعرّض للمحتوى أقوى مؤثر في الشراء الاندفاعي، التفاعل الاجتماعي بعده، والتخصيص أضعفهم. الثقة بتقوّي أثر البث المباشر.",
+    date: "2026-12-22",
+    category: "الميديا باينج",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/tiktok-shop-live-commerce-impulse-egypt-2026.svg'
+  },
+  {
     slug: "product-image-thumbnails-egypt-2026",
     title: "المصغرات في صفحة المنتج: 94% ديسكتوب و34% موبايل",
     excerpt: "Baymard (بنشمارك 60 متجر): 94% من متاجر الديسكتوب بتعرض الصور الإضافية كمصغرات، و34% بس من الموبايل. النقاط والنص مش بيدّوا معلومة عن محتوى الصورة، والصور أول مكان بيروح له العميل.",
