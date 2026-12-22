@@ -2,6 +2,36 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "gifting-flow-egypt-2026",
+    title: "الطلب هدية: 46% من المتاجر مش بتسمح بيه",
+    excerpt: "Baymard: 46% من المتاجر في البنشمارك مش بتوفّر خيار طلب هدية، وتجربة الهدايا في الأغلب «متوسط» أو أسوأ. أهم حاجتين: رسالة شخصية وإخفاء السعر من الفاتورة.",
+    date: "2026-12-22",
+    category: "التجارة الإلكترونية",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/gifting-flow-egypt-2026.svg'
+  },
+  {
+    slug: "responding-negative-reviews-egypt-2026",
+    title: "التقييم السلبي: 87% من المتاجر مش بترد",
+    excerpt: "Baymard: 53% من المستخدمين بيدوّروا على التقييمات السلبية، و37% بيعتبروا رد المتجر إشارة إيجابية، ومع كده 87% من المتاجر مش بترد على السلبي.",
+    date: "2026-12-22",
+    category: "التجارة الإلكترونية",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/responding-negative-reviews-egypt-2026.svg'
+  },
+  {
+    slug: "checkout-apply-buttons-egypt-2026",
+    title: "زرار «تطبيق» في الشيك آوت بيوقف العميل",
+    excerpt: "Baymard: 22% من المتاجر بتطلب «تطبيق» عشان تحفظ بيانات الشيك آوت، والمستخدمين بيفوّتوا الزرار فتضيع البيانات. الاستثناء المنطقي: كود الخصم وكارت الهدية.",
+    date: "2026-12-22",
+    category: "التجارة الإلكترونية",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/checkout-apply-buttons-egypt-2026.svg'
+  },
+  {
     slug: "personizing-producer-personal-brand-egypt-2026",
     title: "كشف الصانع بيرفع الاستعداد للدفع، مش بس القصة",
     excerpt: "Journal of Retailing (2022): معلومات شخصية عن صانع المنتج رفعت الاستعداد للدفع 27% في تجربة ميدانية، والوسيط هو الإحساس بالتواصل الاجتماعي مش الجودة المدركة. المعلومة مش لازم تكون عن المهارة.",
