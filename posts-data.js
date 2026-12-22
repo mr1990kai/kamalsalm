@@ -2,6 +2,16 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "personizing-producer-personal-brand-egypt-2026",
+    title: "كشف الصانع بيرفع الاستعداد للدفع، مش بس القصة",
+    excerpt: "Journal of Retailing (2022): معلومات شخصية عن صانع المنتج رفعت الاستعداد للدفع 27% في تجربة ميدانية، والوسيط هو الإحساس بالتواصل الاجتماعي مش الجودة المدركة. المعلومة مش لازم تكون عن المهارة.",
+    date: "2026-12-22",
+    category: "التسويق",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/personizing-producer-personal-brand-egypt-2026.svg'
+  },
+  {
     slug: "nostalgic-ads-brand-recall-egypt-2026",
     title: "الإعلان الحنيني وتذكّر الاسم: الذكرى قبل المعلومات",
     excerpt: "Psychology & Marketing (2025): ثلاث تجارب على 12-16 براند — الإعلان الحنيني بيرفع تذكّر اسم البراند أكتر من الإعلان المعلوماتي، والأثر أقوى لما تكون الذكريات السابقة قوية، وظهر في فئتين عمريتين.",
