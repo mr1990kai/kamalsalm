@@ -2,6 +2,36 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "order-confirmation-page-egypt-2026",
+    title: "صفحة تأكيد الطلب: ست استخدامات بعد الشراء",
+    excerpt: "Baymard: صفحة التأكيد بتتساب كطريق مسدود في أغلب المتاجر، والبحث بيقترح ست استخدامات بعد الشراء - بيع إضافي، نشرة، إنشاء حساب، محتوى تعليمي، تطبيقات وعروض، واستبيان - بشرط الوضوح الأول.",
+    date: "2026-12-24",
+    category: "التجارة الإلكترونية",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/order-confirmation-page-egypt-2026.svg'
+  },
+  {
+    slug: "checkout-progress-indicator-egypt-2026",
+    title: "شريط خطوات الشيك آوت: وعد لازم يكون صادق",
+    excerpt: "دليل Baymard: مؤشر التقدم لازم يطابق العملية الحقيقية، ويخلي الخطوات السابقة قابلة للضغط، ويدّي رد فعل فوري. والمؤشر الكذاب أسوأ من عدمه.",
+    date: "2026-12-24",
+    category: "التجارة الإلكترونية",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/checkout-progress-indicator-egypt-2026.svg'
+  },
+  {
+    slug: "product-page-ux-2026-egypt-2026",
+    title: "صفحة المنتج: 62% من المتاجر متوسطة أو أسوأ",
+    excerpt: "بنشمارك Baymard 2026: 62% من المتاجر أداء صفحة المنتج عندها متوسط أو أسوأ، و48% ديسكتوب و38% موبايل و36% تطبيقات عندها أداء مقبول أو كويس. مفيش متجر ممتاز.",
+    date: "2026-12-24",
+    category: "التجارة الإلكترونية",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/product-page-ux-2026-egypt-2026.svg'
+  },
+  {
     slug: "certainty-language-founder-posts-egypt-2026",
     title: "لغة اليقين في بوستات المؤسس: تفاعل أعلى",
     excerpt: "Journal of Interactive Marketing (2020): تحليل أكتر من 15 ألف رسالة براند وتجارب مضبوطة - كلمات اليقين بتزود اللايكات والتعليقات والمشاركات، والسبب الإحساس بالقوة، والتأثير أقوى في الثقافات عالية power distance.",
