@@ -2,6 +2,16 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "certainty-language-founder-posts-egypt-2026",
+    title: "لغة اليقين في بوستات المؤسس: تفاعل أعلى",
+    excerpt: "Journal of Interactive Marketing (2020): تحليل أكتر من 15 ألف رسالة براند وتجارب مضبوطة - كلمات اليقين بتزود اللايكات والتعليقات والمشاركات، والسبب الإحساس بالقوة، والتأثير أقوى في الثقافات عالية power distance.",
+    date: "2026-12-24",
+    category: "التسويق",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/certainty-language-founder-posts-egypt-2026.svg'
+  },
+  {
     slug: "visual-complexity-brand-status-egypt-2026",
     title: "التعقيد البصري ومكانة البراند: المتوسط هو الأسوأ",
     excerpt: "Journal of the Academy of Marketing Science (2026): تحليل أكتر من 400 ألف صورة وتجربة مضبوطة - تعقيد الحواف أثره U على إدراك المكانة (الأدنى عند المتوسط)، وتعقيد الألوان بيقللها، والمسار عناية بصرية مدركة ثم ندرة.",
