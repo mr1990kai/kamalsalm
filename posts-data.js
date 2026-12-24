@@ -2,6 +2,16 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "visual-complexity-brand-status-egypt-2026",
+    title: "التعقيد البصري ومكانة البراند: المتوسط هو الأسوأ",
+    excerpt: "Journal of the Academy of Marketing Science (2026): تحليل أكتر من 400 ألف صورة وتجربة مضبوطة - تعقيد الحواف أثره U على إدراك المكانة (الأدنى عند المتوسط)، وتعقيد الألوان بيقللها، والمسار عناية بصرية مدركة ثم ندرة.",
+    date: "2026-12-24",
+    category: "البراندينج",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/visual-complexity-brand-status-egypt-2026.svg'
+  },
+  {
     slug: "delayed-account-creation-egypt-2026",
     title: "إنشاء الحساب: أجّله لصفحة التأكيد",
     excerpt: "Baymard: 42% من المتاجر بتطلب إنشاء حساب في بداية الشيك آوت أو قبله، وده بيوقف العملاء ويخليهم يسيبوا الطلب. التأجيل لصفحة التأكيد بيحل المشكلة، مع إبقاء الشراء كضيف متاح دايمًا.",
