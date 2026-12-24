@@ -62,6 +62,34 @@ window.PROJECTS=[
       "kind": "landing"
   },
   {
+    "slug": "sidrcomb",
+    "cover": "sidrcomb-cover.jpg",
+    "platform": "Easy Order",
+    "year": "2026",
+    "title": { "ar": "شمع عسل السدر الإماراتي", "en": "UAE Sidr Honeycomb" },
+    "desc": {
+      "ar": "صفحة هبوط لمنتج واحد: قرص شمع عسل السدر الإماراتي بثلاث باقات حتى الطلب.",
+      "en": "A single-product landing page for Emirati sidr honeycomb with three packages, up to the order."
+    },
+    "href": "sidrcomb.html",
+    "workType": { "ar": "صفحة هبوط", "en": "Landing page" },
+    "kind": "landing"
+  },
+  {
+    "slug": "sidrcream",
+    "cover": "sidrcream-cover.jpg",
+    "platform": "Easy Order",
+    "year": "2026",
+    "title": { "ar": "شمع سدر بالقشطة العربية", "en": "Sidr Honeycomb with Arab Cream" },
+    "desc": {
+      "ar": "صفحة هبوط لمنتج واحد: شمع سدر على قشطة عربية بخمس طبقات، من الهيرو للطلب.",
+      "en": "A single-product landing page for sidr honeycomb on Arab cream in five layers, from hero to order."
+    },
+    "href": "sidrcream.html",
+    "workType": { "ar": "صفحة هبوط", "en": "Landing page" },
+    "kind": "landing"
+  },
+  {
     "slug": "nova",
     "cover": "nova-cover.jpg",
     "platform": "Easy Order",
