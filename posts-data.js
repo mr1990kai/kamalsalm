@@ -2,6 +2,36 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "homepage-category-navigation-egypt-2026",
+    title: "التنقل والأقسام: 61% من متاجر الديسكتوب متوسطة أو ضعيفة",
+    excerpt: "بنشمارك Baymard 2026: 61% من متاجر الديسكتوب و65% من متاجر الموبايل أداء التنقل عندها متوسط أو ضعيف، وتصنيف الأقسام أسوأ موضوع في الاتنين. أكتر من 17 ألف تقييم و180+ متجر.",
+    date: "2026-12-25",
+    category: "التجارة الإلكترونية",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/homepage-category-navigation-egypt-2026.svg'
+  },
+  {
+    slug: "product-spec-sheet-scannability-egypt-2026",
+    title: "جدول المواصفات: 50% من المتاجر صعب القراءة",
+    excerpt: "بنشمارك: 50% من المتاجر جداول مواصفاتها صعبة القراءة السريعة، والمشكلة في التنظيم مش البيانات. أربع طرق: تجميع، إبراز أهم المواصفات، ستايل، وطريقة عرض.",
+    date: "2026-12-25",
+    category: "التجارة الإلكترونية",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/product-spec-sheet-scannability-egypt-2026.svg'
+  },
+  {
+    slug: "b2b-buyer-self-service-egypt-2026",
+    title: "مشتري B2B بيفضل الخدمة الذاتية على المندوب",
+    excerpt: "بنشمارك (ديسمبر 2026): 1,061 مشتري B2B أمريكي - الخدمة الذاتية مفضلة على مندوب المبيعات، وناس استخدمت حلول يدوية، وناس سابت موردين بسبب السعر والتوفر وتجربة الموقع.",
+    date: "2026-12-25",
+    category: "التجارة الإلكترونية",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/b2b-buyer-self-service-egypt-2026.svg'
+  },
+  {
     slug: "ceo-self-disclosure-relationship-norms-egypt-2026",
     title: "إفصاح المؤسس على إنستجرام: بيكسب في علاقة ويخسر في التانية",
     excerpt: "International Journal of Advertising: تصميم 2×2 - الإفصاح العالي أنتج موقف أحسن ناحية الرئيس التنفيذي والبراند في العلاقة المجتمعية، وانعكس في العلاقة التبادلية. الفرق في توقع العميل، مش في كمية الكلام.",
