@@ -2,6 +2,16 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "ceo-self-disclosure-relationship-norms-egypt-2026",
+    title: "إفصاح المؤسس على إنستجرام: بيكسب في علاقة ويخسر في التانية",
+    excerpt: "International Journal of Advertising: تصميم 2×2 - الإفصاح العالي أنتج موقف أحسن ناحية الرئيس التنفيذي والبراند في العلاقة المجتمعية، وانعكس في العلاقة التبادلية. الفرق في توقع العميل، مش في كمية الكلام.",
+    date: "2026-12-25",
+    category: "التسويق",
+    lang: "ar",
+    read: 8,
+    cover: 'images/covers/ceo-self-disclosure-relationship-norms-egypt-2026.svg'
+  },
+  {
     slug: "brand-collaboration-spillover-egypt-2026",
     title: "التعاون بين البراندات بيفتح دماغ العميل",
     excerpt: "Journal of Retailing (2026): التعاون بيخلق عقلية أوسع عند العميل، والعقلية دي بتشجع اختيارات برّه عائلة البراند، مع ضبط الولاء. الوسيط هو العقلية مش الولاء، والبيانات من بانل آسيوي.",
