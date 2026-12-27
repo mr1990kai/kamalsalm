@@ -46,7 +46,8 @@
    be fixed and transparent, so on scroll the filter row and its active chip
    drew over the brand and the nav. Keep this page's header opaque so the
    content passes behind it cleanly. */
-.blog-index .site-header{
+.blog-index .site-header,
+.article-page .site-header{
   background:var(--paper,#f6f6f4) !important;
   border-bottom:1px solid var(--line,#d9d9d5) !important;
   backdrop-filter:none !important;
