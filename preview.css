@@ -989,3 +989,25 @@ body.en .pv-ar-only { display: none !important; }
 .projects-hero .eyebrow,
 .project-count,
 .project-stack--all .project-card-meta span { color: var(--pv-muted) !important; }
+
+/* ===== Tamooya (veil) — approved style A: medium blur + light dim =====
+   One rule for every image or video frame that shows a woman
+   (visible hair, makeup or body). CSS only: no JS, no libraries. */
+:is(
+  img[src="nova-cover.jpg"], img[src="nova-1.jpg"], img[src="nova-2.jpg"], img[src="nova-3.jpg"],
+  img[src="02.jpg"], img[src="K1.jpg"], img[src="03.jpg"], img[src="06.jpg"],
+  img[src="010.jpg"], img[src="vibmarket-cover.jpg"], img[src="vibmarket-1.jpg"], img[src="V1.jpg"],
+  video[poster="nova-cover.jpg"], video[poster="K1.jpg"], video[poster="06.jpg"],
+  video[poster="010.jpg"], video[poster="vibmarket-cover.jpg"], video[poster="V1.jpg"]
+) {
+  filter: blur(13px) brightness(.86) saturate(1.04);
+}
+
+/* Zoom a hair past the frame so the blur never leaves a soft edge.
+   Only inside frames that already clip their media. */
+.pv-card-media :is(img[src="nova-cover.jpg"], img[src="02.jpg"], img[src="03.jpg"], img[src="06.jpg"], img[src="010.jpg"], img[src="vibmarket-cover.jpg"]),
+.pv-deck-card :is(img[src="02.jpg"], img[src="06.jpg"]),
+.pv-case-gallery figure :is(img[src="nova-1.jpg"], img[src="nova-2.jpg"], img[src="nova-3.jpg"], img[src="K1.jpg"], img[src="vibmarket-1.jpg"]),
+.case-video-frame :is(video[poster="nova-cover.jpg"], video[poster="K1.jpg"], video[poster="06.jpg"], video[poster="010.jpg"], video[poster="vibmarket-cover.jpg"], video[poster="V1.jpg"]) {
+  transform: scale(1.06);
+}
