@@ -10,8 +10,8 @@ window.PROJECTS=[
         "en": "SKYLY"
     },
     "desc": {
-        "ar": "متجر هووديز وهاف زيب رجالي ونسائي، أقسام المنتجات فيه بتسحب من الداشبورد، والصور والأسعار اتظبطت.",
-        "en": "A hoodie and half-zip store for men and women, with product sections that pull from the dashboard and corrected photos and prices."
+        "ar": "متجر هووديز وهاف زيب رجالي ونسائي، بهوية واحدة من الرئيسية لصفحة المنتج والسلة.",
+        "en": "A hoodie and half-zip store for men and women, with one identity from the homepage through the product and cart pages."
     },
     "href": "skyly.html",
     "workType": {
