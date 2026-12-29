@@ -1,6 +1,26 @@
 /* قائمة المشاريع: الترتيب هنا هو ترتيب ظهورها في الموقع. */
 window.PROJECTS=[
 {
+    "slug": "skyly",
+    "cover": "skyly-cover.jpg",
+    "platform": "Easy Order",
+    "year": "2026",
+    "title": {
+        "ar": "SKYLY",
+        "en": "SKYLY"
+    },
+    "desc": {
+        "ar": "متجر هووديز وهاف زيب رجالي ونسائي، أقسام المنتجات فيه بتسحب من الداشبورد، والصور والأسعار اتظبطت.",
+        "en": "A hoodie and half-zip store for men and women, with product sections that pull from the dashboard and corrected photos and prices."
+    },
+    "href": "skyly.html",
+    "workType": {
+        "ar": "متجر إلكتروني وتجربة شراء",
+        "en": "Online store & shopping experience"
+    },
+    "kind": "store"
+},
+{
     "slug": "nutrinour",
     "cover": "nutrinour-cover.jpg",
     "platform": "Easy Order",
