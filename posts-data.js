@@ -9,7 +9,7 @@ window.POSTS = [
     category: "التجارة الإلكترونية",
     lang: "ar",
     read: 5,
-    cover: 'images/covers/checkout-perceived-security-egypt-2026.svg'
+    cover: 'images/covers/checkout-perceived-security-egypt-2026-cover.svg'
   },
   {
     slug: "input-masks-phone-fields-egypt-2026",
