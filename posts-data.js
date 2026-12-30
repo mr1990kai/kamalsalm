@@ -9,7 +9,7 @@ window.POSTS = [
     category: "التسويق",
     lang: "ar",
     read: 5,
-    cover: 'images/covers/creator-audience-fit-credibility-egypt-2026.svg'
+    cover: "images/covers/creator-audience-fit-credibility-egypt-2026.svg"
   },
   {
     slug: "3d-logo-depth-trust-egypt-2026",
