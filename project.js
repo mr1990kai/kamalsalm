@@ -98,7 +98,8 @@
       '<div><dt>' + label("services") + '</dt><dd>' + paired(P.services) + '</dd></div>'
     ];
     if (projectRecord && projectRecord.workType) meta.push('<div><dt>' + label("workType") + '</dt><dd>' + paired(projectRecord.workType) + '</dd></div>');
-    if (P.platform) meta.push('<div><dt>' + label("platform") + '</dt><dd>' + esc(P.platform) + '</dd></div>');
+    var kindValue = (projectRecord && projectRecord.kind) || "";
+    if (kindValue) meta.push('<div><dt>' + translated("النوع", "TYPE") + '</dt><dd>' + translated(kindValue === "landing" ? "لاند بيج" : "متجر", kindValue === "landing" ? "Landing page" : "Store") + '</dd></div>');
     if (P.year) meta.push('<div><dt>' + label("year") + '</dt><dd>' + esc(P.year) + '</dd></div>');
 
     var voice = "";

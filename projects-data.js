@@ -170,6 +170,20 @@ window.PROJECTS=[
     "kind": "store"
   },
   {
+    "slug": "rinsan",
+    "cover": "r-insan-cover.jpg",
+    "platform": "Easy Order",
+    "year": "2026",
+    "title": { "ar": "رحلة بناء إنسان", "en": "R-insan" },
+    "desc": {
+      "ar": "صفحة هبوط لبرنامج تربوي ونفسي للأبناء من 11 لـ 18 سنة، بتبيع الرحلة كاملة لحد نموذج الاشتراك.",
+      "en": "A landing page for a faith-and-psychology program for children aged 11 to 18, selling the whole journey through to the subscription form."
+    },
+    "href": "r-insan.html",
+    "workType": { "ar": "صفحة هبوط", "en": "Landing page" },
+    "kind": "landing"
+  },
+  {
     "slug": "kenz",
     "cover": "02.jpg",
     "platform": "Easy Order",
