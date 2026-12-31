@@ -2,6 +2,26 @@
    مقالات كمال الأصلية تُشار إليها بحقل column عند الحاجة. */
 window.POSTS = [
   {
+    slug: "brand-name-length-recognition-egypt-2026",
+    title: "اسم البراند: الطويل بيتفتكر أكتر، والقصير أوي بيكسر الانطباع",
+    excerpt: "Journal of Brand Management 2026: تجربة على 98 مشارك و36 اسم مخترع — الأسماء الأطول اتعرّفت أكتر من الأقصر، والعلاقة بين الطول والانطباع منحنى مقلوب لما الطول يتقاس بالأصوات مش المقاطع، والأسماء الأقصر من تلات أصوات انطباعها أقل إيجابية. النتيجة اتجاه مش حجم أثر، والأسماء كلها مخترعة.",
+    date: "2026-12-31",
+    category: "البراندينج",
+    lang: "ar",
+    read: 5,
+    cover: 'images/covers/brand-name-length-recognition-egypt-2026.svg'
+  },
+  {
+    slug: "meta-engagement-delivery-audience-bias-egypt-2026",
+    title: "إعلانك بيوصل لمين؟ التحسين للتفاعل بيختار الجمهور الأسهل",
+    excerpt: "Marketing Science 2026: حملة على فيسبوك وإنستجرام وصلت 130 مليون شخص و46 مليون تفاعل بـ202 ألف دولار، والأثر على السلوك محدود على المتوسط — استخدام الناموسية زاد 6.7 نقطة في الأسر الأعلى اجتماعيًا (11% فوق التحكم)، والإصابة الحضرية نزلت 33%، والريف مفيش أثر. لما التوصيل اتظبط بـCustom Audience، نفس المحتوى اشتغل مع الكل.",
+    date: "2026-12-31",
+    category: "الميديا باينج",
+    lang: "ar",
+    read: 6,
+    cover: 'images/covers/meta-engagement-delivery-audience-bias-egypt-2026.svg'
+  },
+  {
     slug: "sign-in-redirect-flow-egypt-2026",
     title: "بعد تسجيل الدخول: 34% من المتاجر بتضيّع العميل",
     excerpt: "Baymard: 34% من المتاجر مش بترجّع العميل لمساره بعد تسجيل الدخول، فالعميل بيرجع للرئيسية ويدوّر من جديد، وفي الاختبار ده كان سبب مباشر لترك الموقع. أخطر الحالات هي التسجيل في الشيك آوت، والحل إن المسار يتخزن ويرجع له العميل بعد النجاح.",
@@ -9,7 +29,7 @@ window.POSTS = [
     category: "التجارة الإلكترونية",
     lang: "ar",
     read: 5,
-    cover: "images/covers/sign-in-redirect-flow-egypt-2026.svg"
+    cover: 'images/covers/sign-in-redirect-flow-egypt-2026.svg'
   },
   {
     slug: "grocery-add-to-cart-quantity-egypt-2026",
@@ -19,7 +39,7 @@ window.POSTS = [
     category: "التجارة الإلكترونية",
     lang: "ar",
     read: 5,
-    cover: "images/covers/grocery-add-to-cart-quantity-egypt-2026.svg"
+    cover: 'images/covers/grocery-add-to-cart-quantity-egypt-2026.svg'
   },
   {
     slug: "search-field-prominence-egypt-2026",
@@ -29,7 +49,7 @@ window.POSTS = [
     category: "التجارة الإلكترونية",
     lang: "ar",
     read: 5,
-    cover: "images/covers/search-field-prominence-egypt-2026.svg"
+    cover: 'images/covers/search-field-prominence-egypt-2026.svg'
   },
   {
     slug: "creator-audience-fit-credibility-egypt-2026",
@@ -39,7 +59,7 @@ window.POSTS = [
     category: "التسويق",
     lang: "ar",
     read: 5,
-    cover: "images/covers/creator-audience-fit-credibility-egypt-2026.svg"
+    cover: 'images/covers/creator-audience-fit-credibility-egypt-2026.svg'
   },
   {
     slug: "3d-logo-depth-trust-egypt-2026",
